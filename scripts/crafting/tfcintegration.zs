@@ -76,10 +76,7 @@ Welding.addRecipe("dingotbibronze", <tfc:metal/ingot/bismuth_bronze>, <tfc:metal
 Welding.addRecipe("dingottibronze", <tfc:metal/ingot/bronze>, <tfc:metal/ingot/bronze>, <tfc:metal/double_ingot/bronze>, 0);
 Welding.addRecipe("dingotblbronze", <tfc:metal/ingot/black_bronze>, <tfc:metal/ingot/black_bronze>, <tfc:metal/double_ingot/black_bronze>, 0);
 
-ItemRegistry.registerItemMetal(<tfcthings:metal_bracing>,"wrought_iron",72,true);
-Welding.addRecipe("diapick", <tfcthings:diamond_grit>, <tfc:metal/pick/black_steel>, <minecraft:diamond_pickaxe>, 5);
-Welding.addRecipe("diaaxe", <tfcthings:diamond_grit>, <tfc:metal/axe/black_steel>, <minecraft:diamond_axe>, 5);
-Welding.addRecipe("diashovel", <tfcthings:diamond_grit>, <tfc:metal/shovel/black_steel>, <minecraft:diamond_shovel>, 5);
+
 Welding.addRecipe("goldpick", <tfc:metal/sheet/gold>, <tfc:metal/pick/bronze>, <minecraft:golden_pickaxe>, 2);
 Welding.addRecipe("goldaxe", <tfc:metal/sheet/gold>, <tfc:metal/axe/bronze>, <minecraft:golden_axe>, 2);
 Welding.addRecipe("goldshovel",<tfc:metal/sheet/gold>, <tfc:metal/shovel/bronze>, <minecraft:golden_shovel>, 2);
@@ -119,7 +116,7 @@ Grindstone.addRecipe(<tfc:food/wheat_grain>, <tfc:food/wheat_flour>, 0.5f);
 
 
 
-Grindstone.addRecipe(<tfc:brick/quartzite>, <tfcthings:whetstone>, 0.0f);
+
 
 
 

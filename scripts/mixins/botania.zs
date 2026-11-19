@@ -11,6 +11,7 @@ import native.net.msrandom.witchery.init.WitcheryBlocks;
 import native.vazkii.botania.api.lexicon.multiblock.Multiblock;
 import native.net.minecraft.world.World;
 import native.net.minecraft.util.EnumFacing;
+import native.net.minecraft.item.EnumDyeColor;
 
 
 #mixin {targets: "vazkii.botania.client.integration.jei.manapool.ManaPoolRecipeWrapper"}
@@ -167,6 +168,29 @@ function LapistoAltar() as Block
     }
 }
 
+
+#mixin {targets:"vazkii.botania.common.block.subtile.functional.SubTileJadedAmaranthus"}
+zenClass tweakAmaranth {
+    #mixin ModifyVariable
+    #{
+    #    method: "onUpdate",
+    #   name: "color",
+    #    at: {      
+    #        value: "STORE",
+    #         ordinal: 0,
+    #        target: "color"
+    #    }
+    #}
+    function modColor(value as EnumDyeColor) as EnumDyeColor
+    {
+        val colMap= [0,2,4,9] as int[];
+
+        return EnumDyeColor.byMetadata(colMap[(value.ordinal() & 3)]);
+    }
+
+
+
+}
 
 
 

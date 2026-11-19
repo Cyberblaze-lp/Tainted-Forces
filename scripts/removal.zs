@@ -394,7 +394,11 @@
 		<thermaldynamics:relay>,
 		<thermalfoundation:material:513>,
 		<thermalfoundation:material:514>,
-		<thermalfoundation:material:515>
+		<thermalfoundation:material:515>,
+		<thaumcraft:phial>,
+		<botania:tinyplanetblock>,
+		<botania:manatablet>,
+		<botania:dye:*>
 	]{
 		recipes.remove(output);
 	}
@@ -422,7 +426,6 @@
 	]{
 		recipes.removeByRecipeName(name);
 	}
-	recipes.removeShaped(<betternether:reeds_block>, [[<ore:sugarcane>, <ore:sugarcane>, <ore:sugarcane>], [<ore:sugarcane>, <ore:sugarcane>, <ore:sugarcane>], [<ore:sugarcane>, <ore:sugarcane>, <ore:sugarcane>]]);
 	recipes.removeShaped(<camping:knife>, [[<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>], [<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>], [<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>]]);
 	recipes.removeShaped(<ic2:neutron_reflector>, [[<ore:dustTin>, <ore:dustCoal>, <ore:dustTin>],[<ore:dustCoal>, <ore:plateCopper>, <ore:dustCoal>], [<ore:dustTin>, <ore:dustCoal>, <ore:dustTin>]]);
 	recipes.removeShaped(<ic2:thick_neutron_reflector>, [[<ore:plateCopper>, <ic2:neutron_reflector>, <ore:plateCopper>],[<ic2:neutron_reflector>, <ore:plateCopper>, <ic2:neutron_reflector>], [<ore:plateCopper>, <ic2:neutron_reflector>, <ore:plateCopper>]]);
@@ -511,6 +514,10 @@
 	mods.botania.Apothecary.removeRecipe("daffomill");
 	mods.botania.Apothecary.removeRecipe("jadedAmaranthus");
 	mods.botania.Apothecary.removeRecipe("rannuncarpus");
+	mods.botania.Apothecary.removeRecipe("hydroangeas");
+	mods.botania.Apothecary.removeRecipe("bubbell");
+	mods.botania.Apothecary.removeRecipe("endoflame");
+
 //Done!
 
 

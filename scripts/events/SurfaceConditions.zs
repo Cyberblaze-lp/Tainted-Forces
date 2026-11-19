@@ -15,7 +15,7 @@ import crafttweaker.world.IWorldInfo;
 import native.net.minecraftforge.common.DimensionManager;
 
 
-//Add tooltips *before SC does its
+//Add tooltips before SC does its
 	<thaumcraft:sapling_silverwood>.addTooltip(format.aqua("Needs to be planted in a Chunk with a Cinnabar Vein"));
 //End
 
@@ -29,6 +29,19 @@ import native.net.minecraftforge.common.DimensionManager;
 			dims = dimsIn;
 		}
 	}
+	static dimNames as string[int] = {
+		0: "Overworld",
+		-1:"Nether",
+		1:"End",
+		3:"Lunar Plane",
+		-3: "Space",
+		20:"Betweenlands",
+		14676:"Emptiness",
+		11:"Dream Realm",
+		12:"Detroit",
+		13:"Mirror Dimension"
+
+	};
 
 	static dimMap as RestrictionEntry[IBlockState] = {} as RestrictionEntry[IBlockState];
 
@@ -56,7 +69,7 @@ import native.net.minecraftforge.common.DimensionManager;
 			item.addTooltip(format.darkRed(format.bold("Surface Conditions: NOT Placeable in")));
 			for dim in dims{
 				item.addAdvancedTooltip(function(item) {
-					val dimName as string = DimensionManager.getProviderType(dim).getName();
+					val dimName as string = dimNames[dim];
 					return "§4-"+dimName;
 				});
 			}
@@ -64,7 +77,7 @@ import native.net.minecraftforge.common.DimensionManager;
 			item.addTooltip(format.darkAqua(format.bold("Surface Conditions: Placeable in")));
 			for dim in dims{
 				item.addAdvancedTooltip(function(item) {
-					val dimName as string = DimensionManager.getProviderType(dim).getName();
+					val dimName as string = dimNames[dim];
 					return "§3-"+dimName;
 				});
 			}

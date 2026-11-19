@@ -52,7 +52,7 @@ b.setModid("thebetweenlands");
 b.setIcon(<thebetweenlands:caving_rope>);
 
 b.addSlot(IJeiUtils.createItemSlot( 0, 8, true));
-b.addSlot(IJeiUtils.createItemSlot( 80, 9, false));
+b.addSlot(IJeiUtils.createItemSlot( 80, 7, false));
 b.addElement(IJeiUtils.createArrowElement(40, 8, 0));
 
 b.addRecipeCatalyst(<thebetweenlands:simulacrum_deepman:2>); 

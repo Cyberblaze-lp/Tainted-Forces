@@ -29,8 +29,8 @@ import crafttweaker.item.IItemStack;
 <tfc:metal/ingot/black_steel>.setAspects(<aspect:metallum>*15, <aspect:ordo>*5,<aspect:tenebrae>*10);
 <tfc:metal/ingot/tungsten>.setAspects(<aspect:metallum>*15,<aspect:machina>*10,<aspect:ignis>*30);
 <tfc:metal/ingot/tungsten_steel>.setAspects(<aspect:metallum>*20,<aspect:ignis>*10,<aspect:praemunio>*20);
-
-
+<minecraft:redstone>.setAspects(<aspect:potentia>*1);
+<minecraft:clay_ball>.setAspects(<aspect:terra>*1, <aspect:aqua>*1);
 
 
 <contenttweaker:taint_tendril>.setAspects(<aspect:vitium>*10,<aspect:desiderium>*5,<aspect:victus>*5);
@@ -83,8 +83,8 @@ mods.thaumcraft.Crucible.registerRecipe("glowstonefix", "HEDGEALCHEMY@1", <minec
 mods.thaumcraft.Crucible.registerRecipe("gunpowderfix", "HEDGEALCHEMY@1", <minecraft:gunpowder>*2, <minecraft:gunpowder>, [<aspect:ignis>*10, <aspect:perditio>*10, <aspect:alkimia>*5]);
 
 
-mods.thaumcraft.Crucible.registerRecipe("claydupe", "HEDGEALCHEMY@2", <minecraft:clay_ball>*2, <minecraft:clay_ball>, [<aspect:aqua>*5, <aspect:terra>*5]);
-mods.thaumcraft.Crucible.registerRecipe("redstonefromsalt", "HEDGEALCHEMY@2", <minecraft:redstone>, <ore:gemChippedRuby>, [<aspect:potentia>*10, <aspect:mortuus>*1]);
+mods.thaumcraft.Crucible.registerRecipe("claydupe", "HEDGEALCHEMY@2", <minecraft:clay_ball>*6, <minecraft:clay_ball>, [<aspect:aqua>*5, <aspect:terra>*5]);
+mods.thaumcraft.Crucible.registerRecipe("redstonefromsalt", "HEDGEALCHEMY@2", <minecraft:redstone>*20, <ore:dustRedstone>, [<aspect:potentia>*20, <aspect:mortuus>*1]);
 mods.thaumcraft.Crucible.registerRecipe("stringfix", "HEDGEALCHEMY@2", <minecraft:string>, <ore:straw>, [<aspect:fabrico>*5, <aspect:bestia>]);
 mods.thaumcraft.Crucible.registerRecipe("webfix", "HEDGEALCHEMY@2", <minecraft:web>, <ore:string>, [<aspect:vinculum>*5]);
 mods.thaumcraft.Crucible.registerRecipe("jute", "HEDGEALCHEMY@2", <tfc:crop/product/jute_fiber>, <ore:thatch>, [<aspect:herba>*5, <aspect:vinculum>*5]);
@@ -191,11 +191,7 @@ mods.terrafirmacraft.Barrel.addRecipe("lumen3", <thaumcraft:alumentum>*8, <liqui
 
 
 //jade for warded jars
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarschipped", "WARDEDJARS", 10, [], <thaumcraft:jar_normal>*2, [[<ore:gemChippedJade>, <ore:concrete>,<ore:gemChippedJade>],[<ore:gemChippedJade>, null,<ore:gemChippedJade>],[<ore:gemChippedJade>, <ore:gemChippedJade>,<ore:gemChippedJade>]]);
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarsflawed", "WARDEDJARS", 20, [], <thaumcraft:jar_normal>*4, [[<ore:gemFlawedJade>, <ore:concrete>,<ore:gemFlawedJade>],[<ore:gemFlawedJade>, null,<ore:gemFlawedJade>],[<ore:gemFlawedJade>, <ore:gemFlawedJade>,<ore:gemFlawedJade>]]);
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarsnormal", "WARDEDJARS", 40, [], <thaumcraft:jar_normal>*8, [[<ore:gemJade>, <ore:concrete>,<ore:gemJade>],[<ore:gemJade>, null,<ore:gemJade>],[<ore:gemJade>, <ore:gemJade>,<ore:gemJade>]]);
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarsflawless", "WARDEDJARS", 80, [], <thaumcraft:jar_normal>*16, [[<ore:gemFlawlessJade>, <ore:concrete>,<ore:gemFlawlessJade>],[<ore:gemFlawlessJade>, null,<ore:gemFlawlessJade>],[<ore:gemFlawlessJade>, <ore:gemFlawlessJade>,<ore:gemFlawlessJade>]]);
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarsexquisite", "WARDEDJARS", 160, [], <thaumcraft:jar_normal>*32, [[<ore:gemExquisiteJade>, <ore:concrete>,<ore:gemExquisiteJade>],[<ore:gemExquisiteJade>, null,<ore:gemExquisiteJade>],[<ore:gemExquisiteJade>, <ore:gemExquisiteJade>,<ore:gemExquisiteJade>]]);
+mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("jarsnew", "WARDEDJARS", 10, [], <thaumcraft:jar_normal>*4, [[null, <ore:concrete>,null],[<ore:nuggetQuicksilver>, <thaumcraft:focus_1>,<ore:nuggetQuicksilver>],[<ore:nuggetQuicksilver>, <thaumcraft:focus_1>,<ore:nuggetQuicksilver>]]);
 
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("bettervisresonator", "UNLOCKAUROMANCY@1", 50, [<aspect:aer>,<aspect:aqua>], <thaumcraft:vis_resonator>, [[<ore:nuggetIron>,<ore:gemQuartz>,<ore:nuggetIron>],[<ore:nuggetIron>,<ore:gemFlawlessOpal>,<ore:nuggetIron>],[<ore:nuggetIron>,<ore:gemQuartz>,<ore:nuggetIron>]]);
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("betterinputtransfuser", "ESSENTIATRANSPORT", 500, [<aspect:aer>,<aspect:aqua>], <thaumcraft:essentia_input>, [[<ore:plateBrass>,<minecraft:dispenser>,<ore:plateBrass>],[<ore:plateIron>,<thaumcraft:metal_alchemical_advanced>,<ore:plateIron>]]);

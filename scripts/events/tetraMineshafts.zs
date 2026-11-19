@@ -56,7 +56,7 @@ static pillarfeatures as string[] = [
 
 val rand = mods.ctutils.utils.Math.getRandom();
 events.onEntityJoinWorld(function (event as crafttweaker.event.EntityJoinWorldEvent){
-    if (event.world.isRemote())
+    if (event.world.isRemote()||event.world.getDimension() != 0)
     {
         return;
     }

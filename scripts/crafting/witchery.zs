@@ -144,4 +144,6 @@ import crafttweaker.item.IItemStack;
     
     mods.inworldcrafting.FluidToItem.transform(<minecraft:clay_ball>, <liquid:hot_water>, [<botania:dye:8>*3], false);
     mods.inworldcrafting.FluidToItem.transform(<witchery:attuned_stone>, <liquid:lava>, [ <ore:gemAmethyst>*6, <witchery:icy_needle>*2], true);
+    mods.inworldcrafting.FluidToItem.transform(<witchery:attuned_stone>, <liquid:lava>, [ <ore:powderMana>*10,<ore:gemAmethyst>*6], true);
+
 

@@ -1,0 +1,296 @@
+{
+	"populate": {
+		"white": {
+
+			"distribution": "surface",
+			"generator": {
+				"type":"decoration",
+				"block": {
+							"name": "botania:flower",
+							"properties": {
+								"color": "white"
+								
+							}
+						},
+				"cluster-size": 32,
+				"surface":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						]
+			},
+			"material":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						],
+			"cluster-count": 1,
+			"min-height": 144,
+			"max-height": 256,
+			"retrogen": false,
+			"biome": "all",
+			"chunk-chance":30,
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0
+				]
+			}
+		},
+		"yellow": {
+
+			"distribution": "surface",
+			"generator": {
+				"type":"decoration",
+				"block": {
+							"name": "botania:flower",
+							"properties": {
+								"color": "yellow"
+								
+							}
+						},
+				"cluster-size": 32,
+				"surface":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						]
+			},
+			"material":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						],
+			"cluster-count": 1,
+			"min-height": 144,
+			"max-height": 256,
+			"retrogen": false,
+			"biome": "all",
+			"chunk-chance":30,
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0
+				]
+			}
+		},
+		"magenta": {
+
+			"distribution": "surface",
+			"generator": {
+				"type":"decoration",
+				"block": {
+							"name": "botania:flower",
+							"properties": {
+								"color": "magenta"
+								
+							}
+						},
+				"cluster-size": 32,
+				"surface":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						]
+			},
+			"material":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						],
+			"cluster-count": 1,
+			"min-height": 144,
+			"max-height": 256,
+			"retrogen": false,
+			"biome": "all",
+			"chunk-chance":30,
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0
+				]
+			}
+		},
+		"cyan": {
+
+			"distribution": "surface",
+			"generator": {
+				"type":"decoration",
+				"block": {
+							"name": "botania:flower",
+							"properties": {
+								"color": "cyan"
+								
+							}
+						},
+				"cluster-size": 32,
+				"surface":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						]
+			},
+			"material":[
+							"tfc:grass/granite",
+							"tfc:grass/diorite",
+							"tfc:grass/gabbro",
+							"tfc:grass/shale",
+							"tfc:grass/claystone",
+							"tfc:grass/rocksalt",
+							"tfc:grass/limestone",
+							"tfc:grass/conglomerate",
+							"tfc:grass/dolomite",
+							"tfc:grass/chert",
+							"tfc:grass/chalk",
+							"tfc:grass/rhyolite",
+							"tfc:grass/basalt",
+							"tfc:grass/andesite",
+							"tfc:grass/dacite",
+							"tfc:grass/quartzite",
+							"tfc:grass/slate",
+							"tfc:grass/phyllite",
+							"tfc:grass/schist",
+							"tfc:grass/gneiss",
+							"tfc:grass/marble"
+						],
+			"cluster-count": 1,
+			"min-height": 144,
+			"max-height": 256,
+			"retrogen": false,
+			"biome": "all",
+			"chunk-chance":30,
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					0
+				]
+			}
+		}
+	}
+}

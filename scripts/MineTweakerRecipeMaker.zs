@@ -27,6 +27,23 @@ recipes.removeShaped(<immersiveengineering:wooden_device0>, [[<ore:plankTreatedW
 
 // ================================================================================
 //#MARKER ADD SHAPELESS
+recipes.addShapeless(<botania:dye:3> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>, <ore:petalMagenta>, <ore:petalWhite>]);
+recipes.addShapeless(<botania:dye:6> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalMagenta>, <ore:petalWhite>]);
+recipes.addShapeless(<botania:dye:7> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>, <ore:petalMagenta>, <ore:petalYellow>, <ore:petalWhite>]);
+recipes.addShapeless(<botania:dye:8> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>, <ore:petalMagenta>, <ore:petalYellow>, <ore:petalWhite>, <ore:petalWhite>]);
+recipes.addShapeless(<botania:dye:10> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <botania:petal:9>, <ore:petalMagenta>, <ore:petalMagenta>]);
+recipes.addShapeless(<botania:dye:11> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <botania:petal:9>, <ore:petalMagenta>]);
+recipes.addShapeless(<botania:dye:12> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalYellow>, <ore:petalYellow>, <ore:petalMagenta>, <ore:petalMagenta>, <ore:petalCyan>]);
+recipes.addShapeless(<botania:dye:5> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalCyan>, <botania:petal>]);
+recipes.addShapeless(<botania:dye:13> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalCyan>]);
+recipes.addShapeless(<botania:dye:15> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalMagenta>, <ore:petalCyan>]);
+recipes.addShapeless(<botania:dye:14> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalMagenta>]);
+recipes.addShapeless(<botania:dye:1> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalYellow>, <ore:petalMagenta>]);
+recipes.addShapeless(<botania:dye:4>, [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>]);
+recipes.addShapeless(<botania:dye:9>, [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>]);
+recipes.addShapeless(<botania:dye:2>, [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalMagenta>]);
+recipes.addShapeless(<botania:dye>, [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalWhite>]);
+recipes.addShapeless(<thaumcraft:phial> * 4, [<thaumcraft:jar_normal>]);
 recipes.addShapeless(<tfc:ceramics/fired/fire_brick>, [<ore:clay>, <ore:clay>, <ore:clay>, <thaumcraft:salis_mundus>, <thaumcraft:salis_mundus>, <witchery:wood_ash>, <witchery:wood_ash>, <witchery:wood_ash>]);
 recipes.addShapeless(<witchery:artichoke_globe> * 9, [<contenttweaker:artichoke_block>]);
 recipes.addShapeless(<botania:spreader>, [<ore:livingwood>, <ore:livingwood>, <botania:petalblock:4>]);
@@ -44,7 +61,6 @@ recipes.addShapeless(<railcraft:track_kit:1>.withTag({railcraft: {kit: "railcraf
 recipes.addShapeless(<signals:rail_network_controller>, [<minecraft:map>, <signals:block_signal>]);
 recipes.addShapeless(<minecraft:fire_charge> * 3, [<thaumcraft:alumentum>, <thaumcraft:alumentum>, <minecraft:gunpowder>, <ore:powderBlaze>, <ore:powderBlaze>, <ore:powderBlaze>, <ore:powderBlaze>, <ore:powderBlaze>, <ore:powderBlaze>]);
 recipes.addShapeless(<minecraft:fire_charge>, [<thaumcraft:alumentum>, <thaumcraft:alumentum>]);
-recipes.addShapeless(<botania:fertilizer> * 2, [<botania:petal:*>, <botania:petal:*>, <minecraft:dye:15>]);
 
 recipes.addShapeless(<embers:ember_cartridge>, [<embers:ember_jar>, <embers:ember_jar>, <embers:ember_jar>, <embers:ember_jar>]);
 recipes.addShapeless(<embers:ember_jar>, [<embers:ember_bulb>, <embers:ember_bulb>, <embers:ember_bulb>, <embers:ember_bulb>]);
@@ -57,6 +73,9 @@ recipes.addShapeless(<ic2:reactor_heat_vent>, [<ic2:heat_vent>, <ic2:crafting:7>
 
 // ================================================================================
 //#MARKER ADD SHAPED
+recipes.addShaped(<botania:manatablet>, [[<ore:clothManaweave>, <ore:clothManaweave>], [<ore:livingrock>, <ore:livingrock>]]);
+recipes.addShaped(<botania:lightrelay>, [[null, <ore:powderMana>, null], [<ore:powderMana>, <thaumcraft:salis_mundus>, <ore:powderMana>], [null, <ore:powderMana>, null]]);
+recipes.addShaped(<thaumcraft:jar_normal>, [[<thaumcraft:phial>, <thaumcraft:phial>], [<thaumcraft:phial>, <thaumcraft:phial>]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:6> * 2, [[<ore:plateSteel>, <tfc:metal/ingot/black_steel>, <ore:plateSteel>], [<tfc:metal/ingot/black_steel>, <ore:ingotBlackSteel>, <tfc:metal/ingot/black_steel>], [<ore:plateSteel>, <tfc:metal/ingot/black_steel>, <ore:plateSteel>]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:6> * 2, [[<ore:plateSteel>, <railcraft:charge:5>, <ore:plateSteel>], [<railcraft:charge:5>, null, <railcraft:charge:5>], [<ore:plateSteel>, <railcraft:charge:5>, <ore:plateSteel>]]);
 recipes.addShaped(<mekanism:plasticfence:15> * 6, [[<ore:plasticWhite>, null, <ore:plasticWhite>], [<ore:plasticWhite>, <ore:plasticWhite>, <ore:plasticWhite>], [<ore:plasticWhite>, null, <ore:plasticWhite>]]);
@@ -186,11 +205,7 @@ recipes.addShaped(<ic2:scaffold> * 4, [[<ore:lumber>, <ore:lumber>, <ore:lumber>
 recipes.addShaped(<embers:stamper>, [[<ore:concrete>, <ore:plateIron>, <ore:concrete>], [<ore:ingotCopper>, <ore:plateIron>, <ore:ingotCopper>], [<ore:concrete>, null, <ore:concrete>]]);
 recipes.addShaped(<embers:stamper_base>, [[<ore:plateIron>, null, <ore:plateIron>], [<ore:concrete>, <ore:plateIron>, <ore:concrete>]]);
 
-recipes.addShaped(<thaumcraft:phial> * 64, [[null, <ore:clay>, null], [<ore:gemExquisiteJade>, null, <ore:gemExquisiteJade>], [null, <ore:gemExquisiteJade>, null]]);
-recipes.addShaped(<thaumcraft:phial> * 32, [[null, <ore:clay>, null], [<ore:gemFlawlessJade>, null, <ore:gemFlawlessJade>], [null, <ore:gemFlawlessJade>, null]]);
-recipes.addShaped(<thaumcraft:phial> * 16, [[null, <ore:clay>, null], [<ore:gemJade>, null, <ore:gemJade>], [null, <ore:gemJade>, null]]);
-recipes.addShaped(<thaumcraft:phial> * 8, [[null, <ore:clay>, null], [<ore:gemFlawedJade>, null, <ore:gemFlawedJade>], [null, <ore:gemFlawedJade>, null]]);
-recipes.addShaped(<thaumcraft:phial> * 4, [[null, <ore:clay>, null], [<ore:gemChippedJade>, null, <ore:gemChippedJade>], [null, <ore:gemChippedJade>, null]]);
+
 recipes.addShaped(<ic2:resource:14> * 2, [[<ore:plateBlackSteel>, <ore:plateBlackSteel>], [<ore:plateBlackSteel>, <ore:plateBlackSteel>]]);
 recipes.addShaped(<ic2:te:22>, [[<ore:plateLead>, <thaumcraft:mind>, <ore:plateLead>], [<ic2:te:24>, <ic2:te:24>, <ic2:te:24>], [<ore:plateLead>, <thaumcraft:mind>, <ore:plateLead>]]);
 recipes.addShaped(<ic2:te:24>, [[<ore:plateLead>, <ore:plateLead>, <ore:plateLead>], [<ore:plateLead>, <thaumcraft:mechanism_simple>, <ore:plateLead>], [<ore:plateLead>, <ore:plateLead>, <ore:plateLead>]]);
@@ -209,7 +224,6 @@ recipes.addShaped(<ic2:component_heat_exchanger> * 2, [[null, <ic2:heat_exchange
 recipes.addShaped(<ic2:te:34>, [[<ore:plateIron>, <ic2:crafting:7>, <ore:plateIron>], [<thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>]]);
 recipes.addShaped(<ic2:te:31>, [[<thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>, <thermaldynamics:duct_16:1>], [<ore:plateIron>, <ic2:crafting:7>, <ore:plateIron>]]);
 recipes.addShaped(<mysticalmechanics:gear_fan> * 8, [[<ore:sheetIron>, null, <tfc:metal/sheet/wrought_iron>], [null, <ore:stickIron>, null], [<ore:sheetIron>, null, <ore:sheetIron>]]);
-recipes.addShaped(<botania:manatablet>, [[<ore:livingrock>, <ore:powderMana>, <ore:livingrock>], [<ore:powderMana>, <ore:clothManaweave>, <ore:powderMana>], [<ore:livingrock>, <ore:powderMana>, <ore:livingrock>]]);
 recipes.addShaped(<botania:manaresource:6>, [[<ore:dustRedstone>, <ore:straw>]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:5>, [[<ore:plateSteel>, <embers:blasting_core>, <ore:plateSteel>], [<ore:ingotBlackSteel>, <thaumcraft:mechanism_simple>, <ore:ingotBlackSteel>], [<ore:plateSteel>, <embers:blasting_core>, <ore:plateSteel>]]);
 recipes.addShaped(<immersiveengineering:metal_decoration1:1> * 6, [[<ore:ingotSteel>, <ore:ingotSteel>, <ore:ingotSteel>], [null, <ore:stickIron>, null], [<ore:stickIron>, <ore:ingotSteel>, <ore:stickIron>]]);

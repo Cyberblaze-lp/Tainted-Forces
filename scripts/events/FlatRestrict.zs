@@ -35,7 +35,16 @@ for block in [
 	<weather2:wind_vane>,
 	<railcraft:equipment>,
 	<tfc:placed_item>,
-	<minecraft:structure_block>
+	<minecraft:structure_block>,
+	<minecraft:crafting_table>,
+	<minecraft:comparator>,
+	<minecraft:lever>,
+	<minecraft:stone_button>,
+	<minecraft:wooden_button>,
+	<minecraft:stone_pressure_plate>,
+	<minecraft:wooden_pressure_plate>,
+	<minecraft:light_weighted_pressure_plate>,
+	<minecraft:heavy_weighted_pressure_plate>
 ]
 {
     AllowedTEs[(block as IBlock).definition] = true;

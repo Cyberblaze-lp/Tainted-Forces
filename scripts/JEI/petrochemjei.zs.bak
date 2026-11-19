@@ -47,7 +47,7 @@ bllightning.addRecipeCatalyst(<minecraft:stone:3>);
 bllightning.addRecipeCatalyst(<thebetweenlands:simulacrum_deepman>);
 
 bllightning.addSlot(IJeiUtils.createItemSlot(16, 18, true));
-bllightning.addSlot(IJeiUtils.createItemSlot(80, 18, false));
+bllightning.addSlot(IJeiUtils.createItemSlot(80, 16, false));
 
 
 bllightning.register();

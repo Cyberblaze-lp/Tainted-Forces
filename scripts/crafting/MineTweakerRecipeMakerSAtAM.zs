@@ -63,7 +63,6 @@ recipes.addShapeless(<thaumcraft:plank_greatwood> * 2, [<thaumcraft:log_greatwoo
 recipes.addShapeless(<immersiveengineering:stone_decoration:2> * 3, [<ore:plateBlackSteel>, <tfc:fire_bricks>,<tfc:fire_bricks>]);
 recipes.addShapeless(<minecraft:dirt>, [<ore:dirt>]);
 recipes.addShapeless(<quark:arrow_explosive>, [<minecraft:arrow>, <thaumcraft:alumentum>,<thaumcraft:alumentum> ]);
-recipes.addShapeless(<quark:polished_stone>, [<ore:stonePolished>, <tfcthings:whetstone>.transformDamage(1)]);
 recipes.addShapeless(<tfc:raw/limestone>, [<thebetweenlands:limestone>]);
 
 
