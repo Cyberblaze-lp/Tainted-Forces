@@ -1,0 +1,37 @@
+{
+    "populate":
+    {"antiblocks": {
+
+			"distribution": "uniform",
+			"generator": {
+				"block": {
+                    
+							"name": "chisel:antiblock",
+							"properties": {
+								"variation": "15"
+							}
+                        },
+				    "material": {
+                    
+							"name": "thaumicaugmentation:stone",
+							"properties": {
+								"ta_stone_type": "stone_void"
+							}
+                        },
+				    "cluster-size": 1
+			},
+			"cluster-count": 800,
+			"min-height": 29,
+			"max-height": 100,
+			"retrogen": false,
+			"biome": "all",
+			"dimension": {
+				"restriction": "whitelist",
+				"value": [
+					14676
+				]
+			}
+		}
+
+    }
+}

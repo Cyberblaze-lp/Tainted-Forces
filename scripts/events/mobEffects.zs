@@ -102,7 +102,7 @@ events.onEntityLivingUpdate(function(event as crafttweaker.event.EntityLivingUpd
 });
 
 
-val gooOnly as Class[] = [<entity:thaumcraft:thaumslime>.getClass(), <entity:thaumcraft:taintswarm>.getClass(), <entity:thaumcraft:taintseed>.getClass()];
+val gooOnly as Class[] = [<entity:thaumcraft:thaumslime>.getClass(), <entity:thaumcraft:taintswarm>.getClass()];
 
 // taint death effect: tainted mobs now explode into goo instead of keeling over
 // also replaces their drops with tendrils and goo
@@ -141,6 +141,10 @@ events.onEntityLivingDeathDrops(function(event as crafttweaker.event.EntityLivin
     {
         return;
     }
+    if event.entityLivingBase.definition.id == <entity:thaumcraft:taintseed>.id
+    {
+        event.addItem(<thaumcraft:curio:5>);
+    }
 
     if(gooOnly has event.entityLivingBase.getClass())
     {
@@ -159,6 +163,7 @@ events.onEntityLivingDeathDrops(function(event as crafttweaker.event.EntityLivin
      {
         event.addItem(<contenttweaker:taint_tendril>);
      }
+    
 
 
         
@@ -235,31 +240,21 @@ events.onEntityLivingHurt(function(event as crafttweaker.event.EntityLivingHurtE
 
 val dist as double = 1.8 as double;
 events.onProjectileImpactArrow(function(event as crafttweaker.event.ProjectileImpactArrowEvent){
-
-  
-
     if (isNull(event.entity.definition))
     {
         return;
     }
-
-    val Xpos = event.entity.x; 
-    val Ypos = event.entity.y; 
-    val Zpos = event.entity.z; 
-
-    val Entities = event.entity.world.getEntitiesWithinAABB(IAxisAlignedBB.create(Xpos - dist, Ypos+0.5d - dist, Zpos - dist, Xpos + dist, Ypos+0.5d + dist, Zpos + dist));
+    val entity as IEntity= event.rayTrace.entity;
     
-    for entity in Entities
-    {
-        if !isNull(entity.definition)
-        {   
-            if(entity.definition.id has "cart"||entity.definition.id has "locomo"||entity.definition.id has "turret")
-            {
-                event.cancel();
-                return;
-            }
+    if (!isNull(entity) && !isNull(entity.definition))
+    {   
+        if(entity.definition.id has "cart"||entity.definition.id has "locomo"||entity.definition.id has "turret")
+        {
+            event.cancel();
+            return;
         }
     }
+    
 });
 
 events.onEntityLivingUpdate(function(event as crafttweaker.event.EntityLivingUpdateEvent){

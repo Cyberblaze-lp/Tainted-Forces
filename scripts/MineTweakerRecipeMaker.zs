@@ -73,6 +73,11 @@ recipes.addShapeless(<ic2:reactor_heat_vent>, [<ic2:heat_vent>, <ic2:crafting:7>
 
 // ================================================================================
 //#MARKER ADD SHAPED
+recipes.addShaped(<deeperdepths:chiseled_copper>, [[null, <immersiveengineering:metal_decoration0:4>, null], [<immersiveengineering:metal_decoration0:4>, <immersiveengineering:metal_decoration0:7>, <immersiveengineering:metal_decoration0:4>], [null, <immersiveengineering:metal_decoration0:4>, null]]);
+recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:blockSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>]]);
+recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:7>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:7>], [<thermaldynamics:duct_16:7>, <ore:blockSteel>, <thermaldynamics:duct_16:7>], [<thermaldynamics:duct_16:7>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:7>]]);
+recipes.addShaped(<immersiveengineering:metal_decoration0:4>, [[<thermaldynamics:duct_16:1>, <ore:plateIron>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <ore:fabricHemp>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <ore:plateIron>, <thermaldynamics:duct_16:1>]]);
+recipes.addShaped(<immersiveengineering:metal_decoration0:4>, [[<thermaldynamics:duct_16:1>, <ore:plateIron>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <ore:leather>, <thermaldynamics:duct_16:1>], [<thermaldynamics:duct_16:1>, <ore:plateIron>, <thermaldynamics:duct_16:1>]]);
 recipes.addShaped(<botania:manatablet>, [[<ore:clothManaweave>, <ore:clothManaweave>], [<ore:livingrock>, <ore:livingrock>]]);
 recipes.addShaped(<botania:lightrelay>, [[null, <ore:powderMana>, null], [<ore:powderMana>, <thaumcraft:salis_mundus>, <ore:powderMana>], [null, <ore:powderMana>, null]]);
 recipes.addShaped(<thaumcraft:jar_normal>, [[<thaumcraft:phial>, <thaumcraft:phial>], [<thaumcraft:phial>, <thaumcraft:phial>]]);
@@ -144,7 +149,6 @@ recipes.addShaped(<metalchests:metal_chest:2> * 2, [[<ore:plateSilver>, <ore:pla
 recipes.addShaped(<metalchests:metal_chest:4> * 2, [[<ore:platePlatinum>, <ore:platePlatinum>, <ore:platePlatinum>], [<ore:platePlatinum>, null, <ore:platePlatinum>], [<ore:platePlatinum>, <ore:platePlatinum>, <ore:platePlatinum>]]);
 recipes.addShaped(<metalchests:metal_chest:1> * 2, [[<ore:plateIron>, <ore:plateIron>, <ore:plateIron>], [<ore:plateIron>, null, <ore:plateIron>], [<ore:plateIron>, <ore:plateIron>, <ore:plateIron>]]);
 recipes.addShaped(<metalchests:metal_chest> * 2, [[<ore:plateCopper>, <ore:plateCopper>, <ore:plateCopper>], [<ore:plateCopper>, null, <ore:plateCopper>], [<ore:plateCopper>, <ore:plateCopper>, <ore:plateCopper>]]);
-recipes.addShaped(<botania:corporeaspark>, [[null, <botania:managlass>, null], [<botania:managlass>, <thaumcraft:salis_mundus>, <botania:managlass>], [null, <botania:managlass>, null]]);
 recipes.addShaped(<thermalfoundation:material:23>, [[null, <ore:stone>, null], [<ore:stone>, <ore:stone>, <ore:stone>], [null, <ore:stone>, null]]);
 recipes.addShaped(<quark:charred_nether_bricks> * 8, [[<minecraft:nether_brick>, <minecraft:nether_brick>, <minecraft:nether_brick>], [<minecraft:nether_brick>, <thaumcraft:alumentum>, <minecraft:nether_brick>], [<minecraft:nether_brick>, <minecraft:nether_brick>, <minecraft:nether_brick>]]);
 recipes.addShaped(<railcraft:locomotive_electric>, [[null, <ore:circuitBasic>, null], [<railcraft:charge:5>, <ic2:resource:12>, <railcraft:charge:5>]]);
@@ -250,8 +254,6 @@ recipes.addShaped(<embers:ember_receiver> * 2, [[<ore:stickIron>, <ore:ingotCopp
 recipes.addShaped(<embers:ember_relay> * 4, [[<ore:ingotCopper>], [<ore:stickIron>], [<ore:concrete>]]);
 recipes.addShaped(<integrateddynamics:squeezer>, [[<ore:stickIron>, <ore:plateIron>, <ore:stickIron>], [<ore:stickIron>, null, <ore:stickIron>], [<ore:concrete>,<ore:concrete>,<ore:concrete>]]);
 recipes.addShaped(<immersiveintelligence:metal_decoration:4> * 3, [[<ore:plateBrass>, <ore:dustRedstone>, <ore:plateBrass>], [<ore:ingotIron>, <ore:ingotIron>, <ore:ingotIron>], [<ore:plateBrass>, <ore:dustRedstone>, <ore:plateBrass>]]);
-recipes.addShaped(<immersiveengineering:metal_decoration0:4> * 3, [[<ore:plateIron>, <ore:itemEnchantedFabric>, <ore:plateIron>], [<ore:ingotCopper>, <ore:ingotCopper>, <ore:ingotCopper>], [<ore:plateIron>, <ore:itemEnchantedFabric>, <ore:plateIron>]]);
-recipes.addShaped(<immersiveengineering:metal_decoration0:4> * 2, [[<ore:plateIron>, <ore:leather>, <ore:plateIron>], [<ore:ingotCopper>, <ore:ingotCopper>, <ore:ingotCopper>], [<ore:plateIron>, <ore:leather>, <ore:plateIron>]]);
 recipes.addShaped(<immersiveintelligence:metal_decoration:3> * 3, [[<ore:plankTreatedWood>, <ore:ingotCopper>, <ore:plankTreatedWood>], [<tfc:brass_mechanisms>, <tfc:brass_mechanisms>, <tfc:brass_mechanisms>], [<ore:plankTreatedWood>, <ore:ingotCopper>, <ore:plankTreatedWood>]]);
 recipes.addShaped(<embers:mech_accessor>, [[null, <ore:hopper>, null], [<ore:concrete>, <ore:concrete>, <ore:concrete>]]);
 recipes.addShaped(<embers:mech_actuator_single>, [[null, <mysticalmechanics:gearbox_frame>, null], [<ore:concrete>, <ore:concrete>, <ore:concrete>]]);

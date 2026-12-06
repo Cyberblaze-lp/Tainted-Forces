@@ -1,25 +1,42 @@
-
+#reloadable
+import crafttweaker.block.IBlock;
+import crafttweaker.block.IBlockState;
+import crafttweaker.container.IContainer;
+import crafttweaker.data.IData;
+import crafttweaker.entity.IEntityLivingBase;
+import crafttweaker.item.IIngredient;
+import crafttweaker.item.IItemStack;
+import crafttweaker.item.WeightedItemStack;
+import crafttweaker.liquid.ILiquidStack;
+import crafttweaker.potions.IPotion;
+import crafttweaker.util.IAxisAlignedBB;
+import crafttweaker.util.Math;
+import crafttweaker.world.IBlockPos;
+import crafttweaker.world.IFacing;
+import mods.jei.JEI;
 import mods.modularmachinery.IMachineController;                                                                  
+import mods.modularmachinery.RecipeCheckEvent;
 import mods.modularmachinery.RecipeFinishEvent;
 import mods.modularmachinery.RecipeStartEvent;
-import mods.modularmachinery.RecipeCheckEvent;
 import mods.modularmachinery.RecipeTickEvent;
+import mods.modularmachinery.Sync;
+import mods.randomtweaker.jei.IJeiPanel;
+import mods.randomtweaker.jei.IJeiRecipe;
+import mods.randomtweaker.jei.IJeiUtils;
+import mods.terrafirmacraft.ItemRegistry;
+import mods.zenutils.IByteBuf;
+import mods.zenutils.NetworkHandler;
+import native.hellfirepvp.modularmachinery.common.tiles.base.TileInventory;
+import native.hellfirepvp.modularmachinery.common.tiles.TileItemInputBus;
+import native.net.dries007.tfc.api.capability.food.CapabilityFood;
+import native.net.dries007.tfc.api.capability.food.IFood;
 import native.net.dries007.tfc.objects.blocks.stone.BlockOreTFC;
 import native.net.dries007.tfc.objects.items.metal.ItemOreTFC;
 import native.net.dries007.tfc.world.classic.worldgen.WorldGenOreVeins;
-import crafttweaker.item.IItemStack;
-import crafttweaker.world.IBlockPos;
-import crafttweaker.block.IBlockState;
-import crafttweaker.block.IBlock;
-import crafttweaker.world.IFacing;
-import crafttweaker.util.Math;
-import crafttweaker.data.IData;
-import mods.modularmachinery.Sync;
+import native.net.dries007.tfc.util.calendar.CalendarTFC;
 import native.net.minecraft.tileentity.TileEntity;
-import mods.zenutils.NetworkHandler;
-import mods.zenutils.IByteBuf;
+import thaumcraft.aspect.CTAspectStack;
 
-<modularmachinery:blockcasing:4>.displayName = "Firebox Casing";
 
 
 mods.modularmachinery.RecipeBuilder.newBuilder("basicflux", "calcifier_t0", 300)
@@ -98,7 +115,7 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
     .addFluidInput(<liquid:steam>*500)
     .addItemOutput(<thebetweenlands:items_misc:27>)
     .setChance(0.65)
-    .addFluidOutput(<liquid:ic2distilled_water>*80)
+    .addFluidOutput(<liquid:ic2distilled_water>*200)
     .addStartHandler(function (event as RecipeStartEvent){
         addCloudsServer(event.controller);
     })
@@ -108,6 +125,8 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
 
 //Buner Drill
     //Helper functions
+    <modularmachinery:blockcasing:4>.displayName = "Firebox Casing";
+
     function checkVeins (iblockstate as IBlockState, controller as IMachineController, pos as IBlockPos) as IItemStack
     {
         val block as BlockOreTFC= iblockstate.getBlock().native as BlockOreTFC;
@@ -225,7 +244,7 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
 
 
     //Perditio Drill
-    mods.modularmachinery.RecipeBuilder.newBuilder("perditioDrilling", "burnerdrill_t1", 100)
+    mods.modularmachinery.RecipeBuilder.newBuilder("perditioDrilling", "burnerdrill_t1", 100, 20, false)
     .addItemOutput(<betterquesting:placeholder>)
     .addItemModifier(function(controller as IMachineController, item as IItemStack) as IItemStack {
     
@@ -386,6 +405,271 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
     .build();
 //Done!
 
+//Heat Exchanger
+    //helper functions
+    //unused rn
+    function getOxidation(controller as IMachineController) as int
+    {
+        val pos as IBlockPos = controller.pos.getOffset(controller.facing, -2);
+        var counter as int = 16;
+        for i in -3 to 4
+        {
+           counter = counter - controller.world.getBlockState(pos.getOffset(controller.facing.rotateY(), i)).meta;
+        }
+        return counter;
+        
+    }
+
+    //recipes
+    mods.modularmachinery.RecipeBuilder.newBuilder("heatexchangerrecipe_water", "heat_exchanger_t2", 40)
+    .addFluidInput(<liquid:water>*800)
+    .addFluidInput(<liquid:ic2hot_coolant>*500)
+    .addFluidOutput(<liquid:steam>*4000)
+    .addFluidOutput(<liquid:ic2coolant>*500)
+    .build();
+
+    mods.modularmachinery.RecipeBuilder.newBuilder("heatexchangerrecipe_distilledwater", "heat_exchanger_t2", 20)
+    .addFluidInput(<liquid:ic2distilled_water>*160)
+    .addFluidInput(<liquid:ic2hot_coolant>*500)
+    .addFluidOutput(<liquid:steam>*8000)
+    .addFluidOutput(<liquid:ic2coolant>*500)
+    .build();
+//Done!
+
+//Entropy Chamber
+    //helper functions
+    
+
+    static recipeSpoilMap as IItemStack[string]={}; 
+    val s as IJeiPanel = JEI.createJei("spoilage", "Item Spoilage");
+
+    s.setBackground(mods.randomtweaker.jei.IJeiUtils.createBackground(105, 32));
+    s.setModid("tfc");
+    s.setIcon(<minecraft:clock>);
+
+    s.addSlot(IJeiUtils.createItemSlot( 0, 8, true));
+    s.addSlot(IJeiUtils.createItemSlot( 80, 6, false));
+    s.addElement(IJeiUtils.createArrowElement(40, 7, 0));
+    s.addRecipeCatalyst(<thaumicaugmentation:stone>);
+    s.register();
+
+    function decayMod(ticksToDecay as int) as float
+    {
+        return 22.0f*24000.0f/ticksToDecay as float;
+    }
+
+    function addSpoilResultSimple(output as IItemStack,  input as IItemStack) as void
+    {
+        recipeSpoilMap[input.definition.id +toString(input.metadata)] = output;
+        val v1 as IJeiRecipe = JEI.createJeiRecipe("spoilage");
+        v1.addInput(input)
+        .addOutput(output)
+        .build();
+    }
+    function addSpoilResult(output as IItemStack, input as IItemStack, time as int)
+    {
+        addSpoilResultSimple(output, input);
+        ItemRegistry.registerFood(input, 0, 0.0, 0.0, decayMod(time), 0.0, 0.0, 0.0, 0.0, 0.0);
+    }
+
+
+    
+    function checkSpoiled(controller as IMachineController, rawInputs as IIngredient[], replaceSpoiled as bool) as bool
+    {
+        val exemptions as IItemStack[]=
+        [
+            <contenttweaker:taint_nutrients>
+        ];
+        var counter as double = 0.0;
+        var acc as double = 0.0;
+        val inputs = IIngredient.getEmpty().orArray(rawInputs);
+        val positions as IBlockPos[] = [
+        controller.pos.getOffset(controller.facing, -2),
+        controller.pos.getOffset(controller.facing, -1).getOffset(controller.facing.rotateY(), -1),
+        controller.pos.getOffset(controller.facing, -1).getOffset(controller.facing.rotateY(), 1)
+        ];
+        for pos in positions 
+        {
+            var nativeTE as TileEntity = controller.world.native.getTileEntity(pos.native);
+
+            if(!(nativeTE instanceof TileItemInputBus))
+            {
+                continue;
+            }
+            val bus as TileItemInputBus = nativeTE as TileItemInputBus;
+            val inventory = bus.getInventory();
+            val slotCount as int = inventory.getSlots();
+            for i in 0 to slotCount {
+                val stackInInv as IItemStack = inventory.getStackInSlot(i).wrapper;
+                
+                if(inputs.matches(stackInInv))
+                {
+                    if stackInInv.isRotten()
+                    {
+                        val amount = stackInInv.amount;
+                        val spoiledItem as IItemStack = recipeSpoilMap[stackInInv.definition.id+toString(stackInInv.damage)];
+                        inventory.setStackInSlot(i, (spoiledItem*amount).native);
+                        
+                        val map2 as IData = {
+                        "freshness" : 0.0d
+                        };
+                        controller.customData = map2;
+                        return true;
+                    }
+                    else if !isNull(stackInInv.native.getCapability(CapabilityFood.CAPABILITY, null)) && !(exemptions has stackInInv)
+                    {
+                        val cap as IFood = stackInInv.native.getCapability(CapabilityFood.CAPABILITY, null);
+                        val R as double = cap.getRottenDate() as double;
+                        val T as double = CalendarTFC.PLAYER_TIME.getTicks() as double;
+                        val C as double = cap.getCreationDate() as double;
+                        val freshness as double = (R-T)/(R-C);
+                        counter +=1.0;
+                        acc += freshness;
+                    }
+                }
+            }
+        }
+        val map1 as IData = 
+        {
+            "freshness" : acc/counter
+        };
+        controller.customData = map1;
+        return false;
+    }
+    
+    function spawnTendrils(controller as IMachineController, effect as IPotion, time as int)
+    {
+        val effect1 = effect.makePotionEffect(time*5, 0, false, true);
+        val resist = <potion:minecraft:resistance>.makePotionEffect(max(2000,time*6), 40 ,true, false) as crafttweaker.potions.IPotionEffect;
+
+        val pos = controller.pos.getOffset(controller.facing, -1);
+        var counter as int = 0;
+        val Entities = controller.world.getEntitiesWithinAABB(IAxisAlignedBB.create(pos.x - 0.5, pos.y , pos.z - 0.5 , pos.x+1.5, pos.y+2.5, pos.z+1.5));
+        for entity in Entities
+        {
+            if(entity.hasDefinition(<entity:thaumcraft:taintacletiny>))
+            {
+               val living as IEntityLivingBase= entity;
+               
+               
+               living.addPotionEffect(resist);
+               resist.performEffect(living);
+               living.addPotionEffect(effect1);
+               effect1.performEffect(living);
+                counter +=1;
+            }
+        }
+        for i in counter to 5
+        {
+            val tendril = <entity:thaumcraft:taintacletiny>.createEntity(controller.world);
+            val x =pos.x as float +0.2f +(mods.ctutils.utils.Math.getRandom().nextInt(0, 127) as float )*0.6/128.0f;
+            val z =pos.z as float as double +0.2f+ (mods.ctutils.utils.Math.getRandom().nextInt(0, 127) as float)*0.6/128.0f;
+            val y= pos.y as float+1.0625f;
+
+            tendril.position3f =crafttweaker.util.Position3f.create(x,y,z);
+            controller.world.spawnEntity(tendril);
+            
+            val living2 as IEntityLivingBase = tendril;
+            living2.addPotionEffect(resist);
+            resist.performEffect(living2);
+            living2.addPotionEffect(effect1);
+            effect1.performEffect(living2);
+        }
+    
+    }
+
+    //recipes
+    function addEChamberRecipe(name as string, time as int, outputItems as WeightedItemStack[], inputItems as WeightedItemStack[], outputFluids as ILiquidStack[], inputFluids as ILiquidStack[],inputAspects as CTAspectStack[], effect as IPotion, resetFreshness as bool)
+    {
+       var inputItemStacks as IItemStack[] = [];
+       val recipe = mods.modularmachinery.RecipeBuilder.newBuilder(name, "entropy_chamber_t5", time);
+    for item in outputItems
+    {
+        recipe.addItemOutput(item.stack).setChance(item.chance)
+        .addItemModifier(function(controller as IMachineController, item as IItemStack) as IItemStack 
+        {
+            val itemNat = item.native;
+            val itemMod = CapabilityFood.updateFoodDecayOnCreate(itemNat);
+            if resetFreshness
+            {
+                return itemMod.wrapper;
+            }
+
+            var freshness as double = 0.0;
+            if isNull (controller.customData)||isNull (controller.customData.freshness)
+            {
+                freshness = 0.5;
+            }
+            else
+            {
+                freshness =(controller.customData.freshness as double);
+            }
+            val cap as IFood = itemNat.getCapability(CapabilityFood.CAPABILITY, null);
+            val R as long = cap.getRottenDate();
+            val T as long = CalendarTFC.PLAYER_TIME.getTicks();
+            val newDate as long = T+((1.0-freshness) * (R-T) as long);
+            cap.setCreationDate(newDate);
+            return itemMod.wrapper;
+
+
+            return item;
+        });
+    }
+    for item in inputItems
+    {
+        recipe.addItemInput(item.stack).setChance(item.chance);
+        inputItemStacks = inputItemStacks.add(item.stack);
+    }
+    for aspect in inputAspects
+    {
+        recipe.addAspectInput(aspect.internal.name.toLowerCase(), aspect.amount);
+    }
+    for fluid in outputFluids
+    {
+        recipe.addFluidOutput(fluid);
+    }
+    for fluid in inputFluids
+    {
+        recipe.addFluidInput(fluid);
+    }
+    recipe.addPostCheckHandler(function(event as mods.modularmachinery.RecipeCheckEvent){
+        
+       if checkSpoiled(event.controller, inputItemStacks, true)
+       {
+        event.setFailed("One or more Item inputs are decayed!");
+       }
+       else
+       {
+            spawnTendrils(event.controller,effect, time);
+       }
+    });
+    recipe.build();
+    }
+
+    addEChamberRecipe("betterOliveOil",100,[],[<contenttweaker:taint_nutrients>%20,<tfc:food/olive>],[<liquid:olive_oil_water>*375],[],[], <potion:minecraft:luck>, true);
+    addEChamberRecipe("nutrients1",100,[<contenttweaker:taint_nutrients>],[<witchery:null_catalyst>*8],[],[],[<aspect:vitium>*10], <potion:thaumcraft:fluxtaint>, true);
+    addEChamberRecipe("nutrients2",40,[<contenttweaker:taint_nutrients>*9],[<contenttweaker:taint_nutrients>%20,<minecraft:chorus_fruit_popped>*4, <thaumcraft:curio:5>],[],[],[], <potion:thaumcraft:fluxtaint>, false);
+    addEChamberRecipe("nutrients3",50,[<contenttweaker:taint_nutrients>*60],[<contenttweaker:taint_nutrients>%20,<integrateddynamics:crystalized_chorus_chunk>*5, <thaumcraft:curio:5>*2],[],[],[], <potion:thaumcraft:fluxtaint>, false);
+    addEChamberRecipe("chorusjuicing",20,[<minecraft:chorus_fruit_popped>*3, <minecraft:chorus_flower>%10],[<contenttweaker:taint_nutrients>%20,<minecraft:chorus_fruit>],[],[],[], <potion:minecraft:jump_boost>, false);
+    
+    
+
+    addSpoilResultSimple(<betternether:gray_mold>,<tfc:food/olive>);
+    addSpoilResult(<witchery:null_catalyst>,<contenttweaker:taint_nutrients>, 3500);
+    addSpoilResult(<witchery:null_catalyst>, <thaumcraft:void_seed>, 18000);
+    addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit>, 48000);
+    addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit_popped>, 4500);
+    addSpoilResult(<witchery:null_catalyst>, <integrateddynamics:crystalized_chorus_chunk>, 48000);
+    addSpoilResult(<witchery:null_catalyst>, <minecraft:dragon_breath>, 8500);
+    addSpoilResult(null, <contenttweaker:taint_tendril>, 3500);
+    addSpoilResult(null, <contenttweaker:taint_goo>, 3500);
+    addSpoilResult(<witchery:null_catalyst>, <contenttweaker:taint_goo>, 3500);
+    addSpoilResult(<contenttweaker:taint_tendril>, <thaumcraft:curio:5>, 12000);
+    
+
+
+    
+//Done!
 
 
 

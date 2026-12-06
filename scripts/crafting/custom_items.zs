@@ -16,10 +16,10 @@ lumen.register();
 
 VanillaFactory.createItem("ignatius_fuel").register();
 
-VanillaFactory.createItemFood("taint_tendril", 0).register();
+VanillaFactory.createItem("taint_tendril").register();
 
-VanillaFactory.createItemFood("taint_goo", 0).register();
-
+VanillaFactory.createItem("taint_goo").register();
+VanillaFactory.createItem("taint_nutrients").register();
 
 var combatpotion as IPotion = VanillaFactory.createPotion("in_combat", 0x552020);
 combatpotion.shouldRender = true;
@@ -41,3 +41,8 @@ artiBlock.toolClass=null;
 artiBlock.toolLevel=0;
 artiBlock.blockHardness=1.0;
 artiBlock.register();
+
+val eyeBlock = VanillaFactory.createBlock("peeping_stone", <blockmaterial:rock>);
+eyeBlock.blockSoundType = <soundtype:stone>;
+eyeBlock.blockHardness=1.0;
+eyeBlock.register();

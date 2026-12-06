@@ -12,6 +12,20 @@
     "drilltop": [
         "modularmachinery:blockinputbus@1",
         "embers:mech_actuator_single@1"
+    ],
+    "exchangercore":[
+        "deeperdepths:chiseled_copper@0",
+        "deeperdepths:chiseled_copper@1",
+        "deeperdepths:chiseled_copper@2"
+    ],
+    "voidchamberside":[
+        "thaumcraft:metal_void@0",
+        "modularmachinery:blockinputbus@1",
+        "modularmachinery:blockoutputbus@1",
+        "modularmachinery:blockfluidinputhatch@2",
+        "modularmachinery:blockfluidoutputhatch@2",
+        "modularmachinery:blockaspectproviderinput"
+
     ]
 }
 

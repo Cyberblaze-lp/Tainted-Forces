@@ -25,10 +25,20 @@ mods.botania.Apothecary.addRecipe("hydroangeas", [<ore:petalCyan>, <ore:petalCya
 mods.botania.Apothecary.addRecipe("endoflame", [<ore:petalRed>, <ore:petalRed>, <ore:petalOrange>, <ore:petalOrange>]);
 mods.botania.Apothecary.addRecipe("bubbell", [<ore:petalCyan>, <ore:petalCyan>, <ore:petalCyan>, <ore:petalCyan>,<ore:dustRedstone>]);
 
-mods.botania.Apothecary.addRecipe(<extrautils2:redorchid>, [<botania:manaresource:6>,<botania:manaresource:6>,<botania:manaresource:6>,<ore:petalRed>, <ore:petalRed>, <ore:petalRed>]);
-mods.botania.Apothecary.addRecipe(<botania:lexicon>.withTag({}), [<thaumcraft:brain>,<ore:paper>,<ore:paper>, <ore:paper>, <ore:petalGreen>, <ore:petalGreen>]);
+mods.botania.Apothecary.addRecipe(<extrautils2:redorchid>, [<ore:dustRedstone>,<ore:dustRedstone>,<ore:dustRedstone>,<botania:dye:14>, <botania:dye:14>, <botania:dye:14>]);
+mods.botania.Apothecary.addRecipe(<witchery:artichoke_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<ore:petalCyan>, <ore:petalCyan>, <ore:petalCyan>]);
+mods.botania.Apothecary.addRecipe(<witchery:snowbell_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<ore:petalWhite>, <ore:petalWhite>, <ore:petalWhite>]);
+mods.botania.Apothecary.addRecipe(<witchery:mandrake_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<botania:dye:12>, <botania:dye:12>, <botania:dye:12>]);
+mods.botania.Apothecary.addRecipe(<witchery:belladonna_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<botania:dye:10>, <botania:dye:10>, <botania:dye:10>]);
+mods.botania.Apothecary.addRecipe(<witchery:wormwood_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<botania:dye:13>, <botania:dye:13>, <botania:dye:13>]);
+mods.botania.Apothecary.addRecipe(<witchery:wolfsbane_seeds>, [<ore:powderMana>,<ore:powderMana>,<ore:powderMana>,<botania:dye:1>, <botania:dye:1>, <botania:dye:1>]);
 
 
+
+
+
+
+mods.botania.Apothecary.addRecipe(<botania:lexicon>.withTag({}), [<thaumcraft:brain>,<ore:paper>,<ore:paper>, <ore:paper>, <ore:dyeGreen>, <ore:dyeGreen>]);
 mods.botania.PureDaisy.addRecipe(<tfc:thatch>,<botania:livingwood>);
 mods.botania.PureDaisy.addRecipe(<quark:gravisand>,<minecraft:sand>);
 

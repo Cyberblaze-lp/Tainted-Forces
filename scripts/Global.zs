@@ -1,3 +1,4 @@
+#reloadable
 #priority 255
 import native.java.lang.Class;
 import native.java.util.Objects;

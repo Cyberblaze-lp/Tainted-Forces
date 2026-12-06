@@ -81,6 +81,7 @@ mods.thaumcraft.Crucible.registerRecipe("springwater", "LIQUIDDEATH", <forge:buc
 
 mods.thaumcraft.Crucible.registerRecipe("glowstonefix", "HEDGEALCHEMY@1", <minecraft:glowstone_dust>*2, <minecraft:glowstone_dust>, [<aspect:sensus>*5, <aspect:lux>*10]);
 mods.thaumcraft.Crucible.registerRecipe("gunpowderfix", "HEDGEALCHEMY@1", <minecraft:gunpowder>*2, <minecraft:gunpowder>, [<aspect:ignis>*10, <aspect:perditio>*10, <aspect:alkimia>*5]);
+mods.thaumcraft.Crucible.registerRecipe("gunpowderfix", "HEDGEALCHEMY@1", <minecraft:gunpowder>*2, <minecraft:gunpowder>, [<aspect:ignis>*10, <aspect:perditio>*10, <aspect:alkimia>*5]);
 
 
 mods.thaumcraft.Crucible.registerRecipe("claydupe", "HEDGEALCHEMY@2", <minecraft:clay_ball>*6, <minecraft:clay_ball>, [<aspect:aqua>*5, <aspect:terra>*5]);
@@ -148,6 +149,9 @@ mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("betterturrets", "BASICTURR
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("bettervent", "IMPROVEDSMELTING2", 150, [<aspect:aer>,<aspect:ordo>], <thaumcraft:smelter_vent>, [[<thaumcraft:fabric>,<thaumcraft:fabric>, <thaumcraft:fabric>],[<thaumcraft:fabric>,<embers:blasting_core>, <thaumcraft:fabric>],[<ore:plateIron>,<embers:blasting_core>, <ore:plateIron>]]);
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("bettersmelter", "ESSENTIASMELTER@2", 50, [<aspect:ignis>], <thaumcraft:smelter_basic>, [[<tfc:brass_mechanisms>, <tfc:ceramics/fired/fire_brick>,<tfc:brass_mechanisms>],[<tfc:ceramics/fired/fire_brick>,<ore:plateLead>, <tfc:ceramics/fired/fire_brick>],[<tfc:ceramics/fired/fire_brick>,<ore:plateLead>, <tfc:ceramics/fired/fire_brick>]]);
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("bettermechanism", "BASEARTIFICE", 20, [], <thaumcraft:mechanism_simple>, [[<ore:tallow>, <tfc:brass_mechanisms>],[<ore:stickIron>,<tfc:brass_mechanisms>]]);
+mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("bettermechanism2", "BASEARTIFICE", 20, [], <thaumcraft:mechanism_simple>, [[<tfc:food/olive>, <tfc:brass_mechanisms>],[<ore:stickIron>,<tfc:brass_mechanisms>]]);
+
+
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("RADIOPOST", "THAUMOSTATIC_HARNESS", 100, [<aspect:aer>*2], <cyberware:radio_post>*6, [[<ore:stickIron>,<thaumcraft:tube>,<ore:stickIron>],[<ore:stickIron>,null,<ore:stickIron>],[<ore:stickIron>,<thaumcraft:tube>,<ore:stickIron>]]);
 
 

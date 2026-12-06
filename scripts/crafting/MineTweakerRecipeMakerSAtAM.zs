@@ -99,6 +99,5 @@ recipes.addShaped(<testdummy:dummy>, [[null, <ore:thatch>, null], [<ore:straw>, 
 recipes.addShaped(<immersiveengineering:blueprint>.withTag({blueprint: "vulcanizer_molds"}), [[<ore:dustVulcanizationCompound>, <ore:dustVulcanizationCompound>, <ore:dustVulcanizationCompound>], [<ore:dyeBlue>, <ore:dyeBlue>, <ore:dyeBlue>], [<ore:paper>, <ore:paper>, <ore:paper>]]);
 recipes.addShaped(<thaumcraft:ore_cinnabar>, [[<ore:gemCinnabar>, <ore:gemCinnabar>], [<ore:gemCinnabar>, <ore:gemCinnabar>]]);
 recipes.addShaped(<tfc:metal/anvil/tungsten_steel>, [[<ore:ingotDoubleTungstenSteel>, <ore:ingotDoubleTungstenSteel>, <ore:ingotDoubleTungstenSteel>], [null, <ore:ingotDoubleTungstenSteel>, null], [<ore:ingotDoubleTungstenSteel>, <ore:ingotDoubleTungstenSteel>, <ore:ingotDoubleTungstenSteel>]]);
-recipes.addShaped(<minecraft:brewing_stand>, [[null, <ore:bowl>, null], [<ore:springBrass>, <ore:rodBlaze>, null], [<ore:brick>, <ore:brick>, <ore:brick>]]);
 
 

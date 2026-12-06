@@ -1,0 +1,26 @@
+
+{
+  "generatorType": "NONE",
+  "minY": 0,
+  "maxY": 255,
+  "offsetX": -5,
+  "offsetY": 0,
+  "offsetZ": -6,
+  "mirrorType": "NONE",
+  "rotation": null,
+  "ignoreEntities": false,
+  "dimensionSpawns": [],
+  "biomeNameSpawns": [],
+  "biomeTagSpawns": [],
+  "isDimensionSpawnsBlacklist": false,
+  "isBiomeNameSpawnsBlacklist": false,
+  "isBiomeTagSpawnsBlacklist": false,
+  "generateEverywhere": false,
+  "integrity": 1,
+  "decay": 0,
+  "filling": "",
+  "fillingMetadata": 1,
+  "fillingType": "AIR",
+  "rarity": 100,
+  "minDistanceToSameTypeStructures": 0
+}

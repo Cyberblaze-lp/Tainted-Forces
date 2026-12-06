@@ -1,0 +1,30 @@
+
+{
+	"generatorType": "NONE",
+	"minY": -1,
+	"maxY": 25,
+	"offsetX": -5,
+	"offsetY": 10,
+	"offsetZ": -15,
+
+	"mirrorType": "LEFT_RIGHT",
+	"rotation": "NONE",
+	"ignoreEntities": false,
+
+	"dimensionSpawns": [14676],
+	"biomeNameSpawns": ["thaumicaugmentation:emptiness_highlands"],
+	"biomeTagSpawns": [],
+	"isDimensionSpawnsBlacklist": false,
+	"isBiomeNameSpawnsBlacklist": false,
+	"isBiomeTagSpawnsBlacklist": false,
+	"generateEverywhere": false,
+
+	"integrity": 1,
+	"decay": 0,
+
+	"filling": "minecraft:prismarine",
+	"fillingMetadata": 0,
+	"fillingType": "AIR",
+	"minDistanceToSameTypeStructures": 50,
+	"rarity": 200
+}

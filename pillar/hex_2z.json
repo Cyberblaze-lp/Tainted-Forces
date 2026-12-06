@@ -1,0 +1,26 @@
+
+{
+  "generatorType": "NONE",
+  "minY": 0,
+  "maxY": 255,
+  "offsetX": 0,
+  "offsetY": 0,
+  "offsetZ": 3,
+  "mirrorType": "NONE",
+  "rotation": "NONE",
+  "ignoreEntities": false,
+  "dimensionSpawns": [],
+  "biomeNameSpawns": [],
+  "biomeTagSpawns": [],
+  "isDimensionSpawnsBlacklist": false,
+  "isBiomeNameSpawnsBlacklist": false,
+  "isBiomeTagSpawnsBlacklist": false,
+  "generateEverywhere": false,
+  "integrity": 1,
+  "decay": 0,
+  "filling": "minecraft:prismarine",
+  "fillingMetadata": 1,
+  "fillingType": "AIR",
+  "rarity": 100,
+  "minDistanceToSameTypeStructures": 0
+}

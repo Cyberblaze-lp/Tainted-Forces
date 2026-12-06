@@ -10,6 +10,12 @@
     "path":"stages/0/recipes/2",
     "value":["thaumcraft:bettermechanism"]
       
-}  
+},
+{
+    "op":"add",
+    "path":"stages/0/recipes/3",
+    "value":["thaumcraft:bettermechanism2"]
+      
+}   
 ]
 }]

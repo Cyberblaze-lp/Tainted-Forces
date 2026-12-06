@@ -54,7 +54,7 @@ import mods.chisel.Carving;
 
     addChiselGroupDef("ieConveyors", [<immersiveengineering:conveyor>.definition]);
 
-    addChiselGroup("basicCorporea", [<botania:corporeaspark>,<botania:corporeaspark:1>,<botania:corporeaindex>,<botania:corporeainterceptor>]);
+    addChiselGroup("basicCorporea", [<botania:lightrelay>,<botania:lightrelay:1>,<botania:lightrelay:2>,<botania:lightrelay:3>,<botania:lightlauncher>,<botania:spark>,<botania:corporeaspark>,<botania:corporeaspark:1>,<botania:corporeaindex>,<botania:corporeainterceptor>]);
 
     addChiselGroup("signals", [<signals:block_signal>,<signals:chain_signal>,<signals:station_marker>,<signals:rail_link>,<signals:ticket>]);
 
@@ -124,7 +124,7 @@ import mods.chisel.Carving;
     ]);
 
     addChiselGroup("lamiDucts", [<thermaldynamics:duct_16:6>, <thermaldynamics:duct_16:7>]);
-    addChiselGroupDef("lamiDucts", [<railcraft:glass>.definition]);
+    addChiselGroupDef("rcGlass", [<railcraft:glass>.definition]);
 
 
     for stone in rocktypes
@@ -133,6 +133,17 @@ import mods.chisel.Carving;
             itemUtils.getItem("tfc:raw/"+stone), 
             itemUtils.getItem("tfc:smooth/"+stone)
         ]);
+        var array as IItemStack[] = [ 
+            itemUtils.getItem("tfc:brick/"+stone),
+            itemUtils.getItem("tfc:stone/button/"+stone),
+            itemUtils.getItem("tfc:stone/pressure_plate/"+stone)
+        ];
+        for item in array
+        {
+            recipes.remove(item);
+        }
+        addChiselGroup("rock"+stone, array+=itemUtils.getItem("tfc:rock/"+stone));
+        
     }
 
     addChiselGroup("seared_block", [

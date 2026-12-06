@@ -52,14 +52,14 @@ furnace.addRecipe(<tfc:food/cooked_horse_meat>, <tfc:food/horse_meat>, 0.2);
 //how long in secs the item with decayMod should take to rot
 
 
-val ticksToDecay as int = 6100;
-// for some odd reason tfc takes the reciprocal of this
-val decayMod as float = 22.0f*24000.0f /ticksToDecay as float;
 
-ItemRegistry.registerFood(<contenttweaker:taint_goo>, 0, 0.0, 0.0, decayMod, 0.0, 0.0, 0.0, 0.0, 0.0);
-ItemRegistry.registerFood(<contenttweaker:taint_tendril>, 0, 0.0, 0.0, decayMod, 0.0, 0.0, 0.0, 0.0, 0.0);
+// for some odd reason tfc takes the reciprocal of the tick time idk so we make a little helper func to convert it to sensible ticks
+// 1 ingame hour is 50s is 1000 ticks
 
-
+function decayMod(ticksToDecay as int) as float
+{
+   return 22.0f*24000.0f/ticksToDecay as float;
+}
 ItemRegistry.registerFood(<botania:manacookie>, 8, 10.0, 10.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0);
 
 
