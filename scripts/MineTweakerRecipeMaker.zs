@@ -73,6 +73,7 @@ recipes.addShapeless(<ic2:reactor_heat_vent>, [<ic2:heat_vent>, <ic2:crafting:7>
 
 // ================================================================================
 //#MARKER ADD SHAPED
+recipes.addShaped(<pneumaticcraft:kerosene_lamp>, [[<ore:plateIron>], [<thaumcraft:focus_1>], [<ore:plateIron>]]);
 recipes.addShaped(<deeperdepths:chiseled_copper>, [[null, <immersiveengineering:metal_decoration0:4>, null], [<immersiveengineering:metal_decoration0:4>, <immersiveengineering:metal_decoration0:7>, <immersiveengineering:metal_decoration0:4>], [null, <immersiveengineering:metal_decoration0:4>, null]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:blockSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:7>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:7>], [<thermaldynamics:duct_16:7>, <ore:blockSteel>, <thermaldynamics:duct_16:7>], [<thermaldynamics:duct_16:7>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:7>]]);
@@ -203,7 +204,7 @@ recipes.addShaped(<tfc:alabaster/raw/plain> * 4, [[<ore:gemQuartz>, <ore:concret
 recipes.addShaped(<tfc:alabaster/raw/plain> * 4, [[<ore:concrete>, <ore:gemQuartz>], [<ore:gemQuartz>, <ore:concrete>]]);
 recipes.addShaped(<tetra:journal>, [[null, <ore:ingotUnknown>, null], [<ore:ingotUnknown>, <ore:gearStone>, <ore:ingotUnknown>], [null, <ore:ingotUnknown>, null]]);
 recipes.addShaped(<embers:codex>, [[<ore:ingotUnknown>], [<tetra:vent_plate>], [<ore:ingotUnknown>]]);
-recipes.addShaped(<astralsorcery:blockmachine:1> * 2, [[null, <ore:livingrock>, <ore:livingwood>], [<ore:livingwoodTwig>, <ore:livingwoodTwig>, <ore:livingwood>]]);
+
 recipes.addShaped(<ic2:scaffold> * 2, [[<ore:stickWood>, <ore:stickWood>, <ore:stickWood>], [null, <ore:stickWood>, null], [<ore:stickWood>, null, <ore:stickWood>]]);
 recipes.addShaped(<ic2:scaffold> * 4, [[<ore:lumber>, <ore:lumber>, <ore:lumber>], [null, <ore:stickWood>, null], [<ore:stickWood>, null, <ore:stickWood>]]);
 recipes.addShaped(<embers:stamper>, [[<ore:concrete>, <ore:plateIron>, <ore:concrete>], [<ore:ingotCopper>, <ore:plateIron>, <ore:ingotCopper>], [<ore:concrete>, null, <ore:concrete>]]);

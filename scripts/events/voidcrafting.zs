@@ -48,11 +48,12 @@ events.onEntityRemove(function(event as EntityRemoveEvent){
         return;
     }
     
-    server.commandManager.executeCommandSilent(event.entity, "summon thaumcraft:specialitem ~ -40 ~ {Item:{id:\""+ output.definition.id +"\",Count:"+toString(output.amount * input.amount) +",Damage:"+ toString(output.metadata)+ "}}");
+    server.commandManager.executeCommandSilent(event.entity, "summon thaumcraft:specialitem ~ -36 ~ {Item:{id:\""+ output.definition.id +"\",Count:"+toString(output.amount * input.amount) +",Damage:"+ toString(output.metadata)+ "}}");
 
 
 
 });
 
-addVoidCraft(<thaumcraft:void_seed>*2, <thaumcraft:void_seed>);
-addVoidCraft(<minecraft:dragon_breath>,<minecraft:glass_bottle>);
+addVoidCraft(<minecraft:ender_pearl>, <thaumcraft:void_seed>);
+addVoidCraft(<thaumicaugmentation:material:5>,<witchery:null_catalyst>);
+addVoidCraft(<botania:manaresource:5>*2,<botania:manaresource:5>);

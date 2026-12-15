@@ -450,7 +450,7 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
     s.addSlot(IJeiUtils.createItemSlot( 0, 8, true));
     s.addSlot(IJeiUtils.createItemSlot( 80, 6, false));
     s.addElement(IJeiUtils.createArrowElement(40, 7, 0));
-    s.addRecipeCatalyst(<thaumicaugmentation:stone>);
+    s.addRecipeCatalyst(<minecraft:clock>);
     s.register();
 
     function decayMod(ticksToDecay as int) as float
@@ -529,6 +529,10 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
                 }
             }
         }
+        if counter < 0.5
+        {
+            counter = 1.0;
+        }
         val map1 as IData = 
         {
             "freshness" : acc/counter
@@ -583,89 +587,111 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
     {
        var inputItemStacks as IItemStack[] = [];
        val recipe = mods.modularmachinery.RecipeBuilder.newBuilder(name, "entropy_chamber_t5", time);
-    for item in outputItems
-    {
-        recipe.addItemOutput(item.stack).setChance(item.chance)
-        .addItemModifier(function(controller as IMachineController, item as IItemStack) as IItemStack 
+        for item in outputItems
         {
-            val itemNat = item.native;
-            val itemMod = CapabilityFood.updateFoodDecayOnCreate(itemNat);
-            if resetFreshness
+            recipe.addItemOutput(item.stack).setChance(item.chance)
+            .addItemModifier(function(controller as IMachineController, item as IItemStack) as IItemStack 
             {
+                val itemNat = item.native;
+                val itemMod = CapabilityFood.updateFoodDecayOnCreate(itemNat);
+                if resetFreshness
+                {
+                    return itemMod.wrapper;
+                }
+
+                var freshness as double = 0.0;
+                if isNull (controller.customData)||isNull (controller.customData.freshness)
+                {
+                    freshness = 0.5;
+                }
+                else
+                {
+                    freshness =(controller.customData.freshness as double);
+                }
+                val cap as IFood = itemNat.getCapability(CapabilityFood.CAPABILITY, null);
+                val R as long = cap.getRottenDate();
+                val T as long = CalendarTFC.PLAYER_TIME.getTicks();
+                val newDate as long = T+((1.0-freshness) * (R-T) as long);
+                cap.setCreationDate(newDate);
                 return itemMod.wrapper;
-            }
-
-            var freshness as double = 0.0;
-            if isNull (controller.customData)||isNull (controller.customData.freshness)
-            {
-                freshness = 0.5;
-            }
-            else
-            {
-                freshness =(controller.customData.freshness as double);
-            }
-            val cap as IFood = itemNat.getCapability(CapabilityFood.CAPABILITY, null);
-            val R as long = cap.getRottenDate();
-            val T as long = CalendarTFC.PLAYER_TIME.getTicks();
-            val newDate as long = T+((1.0-freshness) * (R-T) as long);
-            cap.setCreationDate(newDate);
-            return itemMod.wrapper;
 
 
-            return item;
+                return item;
+            });
+        }
+        for item in inputItems
+        {
+            recipe.addItemInput(item.stack).setChance(item.chance);
+            inputItemStacks = inputItemStacks.add(item.stack);
+        }
+        for aspect in inputAspects
+        {
+            recipe.addAspectInput(aspect.internal.name.toLowerCase(), aspect.amount);
+        }
+        for fluid in outputFluids
+        {
+            recipe.addFluidOutput(fluid);
+        }
+        for fluid in inputFluids
+        {
+            recipe.addFluidInput(fluid);
+        }
+        recipe.addPostCheckHandler(function(event as mods.modularmachinery.RecipeCheckEvent){
+            
+        if checkSpoiled(event.controller, inputItemStacks, true)
+        {
+            event.setFailed("One or more Item inputs are decayed!");
+        }
+        else
+        {
+                spawnTendrils(event.controller,effect, time);
+        }
         });
-    }
-    for item in inputItems
-    {
-        recipe.addItemInput(item.stack).setChance(item.chance);
-        inputItemStacks = inputItemStacks.add(item.stack);
-    }
-    for aspect in inputAspects
-    {
-        recipe.addAspectInput(aspect.internal.name.toLowerCase(), aspect.amount);
-    }
-    for fluid in outputFluids
-    {
-        recipe.addFluidOutput(fluid);
-    }
-    for fluid in inputFluids
-    {
-        recipe.addFluidInput(fluid);
-    }
-    recipe.addPostCheckHandler(function(event as mods.modularmachinery.RecipeCheckEvent){
-        
-       if checkSpoiled(event.controller, inputItemStacks, true)
-       {
-        event.setFailed("One or more Item inputs are decayed!");
-       }
-       else
-       {
-            spawnTendrils(event.controller,effect, time);
-       }
-    });
-    recipe.build();
+        recipe.build();
     }
 
-    addEChamberRecipe("betterOliveOil",100,[],[<contenttweaker:taint_nutrients>%20,<tfc:food/olive>],[<liquid:olive_oil_water>*375],[],[], <potion:minecraft:luck>, true);
+    addEChamberRecipe("betterOliveOil",20,[],[<contenttweaker:taint_nutrients>%20,<tfc:food/olive>],[<liquid:olive_oil_water>*375],[],[], <potion:minecraft:luck>, true);
     addEChamberRecipe("nutrients1",100,[<contenttweaker:taint_nutrients>],[<witchery:null_catalyst>*8],[],[],[<aspect:vitium>*10], <potion:thaumcraft:fluxtaint>, true);
-    addEChamberRecipe("nutrients2",40,[<contenttweaker:taint_nutrients>*9],[<contenttweaker:taint_nutrients>%20,<minecraft:chorus_fruit_popped>*4, <thaumcraft:curio:5>],[],[],[], <potion:thaumcraft:fluxtaint>, false);
-    addEChamberRecipe("nutrients3",50,[<contenttweaker:taint_nutrients>*60],[<contenttweaker:taint_nutrients>%20,<integrateddynamics:crystalized_chorus_chunk>*5, <thaumcraft:curio:5>*2],[],[],[], <potion:thaumcraft:fluxtaint>, false);
+    addEChamberRecipe("nutrients2",40,[<contenttweaker:taint_nutrients>*9],[<contenttweaker:taint_nutrients>%40,<minecraft:chorus_fruit_popped>*4, <thaumcraft:curio:5>],[],[],[], <potion:thaumcraft:fluxtaint>, false);
+    addEChamberRecipe("nutrients3",50,[<contenttweaker:taint_nutrients>*60],[<contenttweaker:taint_nutrients>%50,<integrateddynamics:crystalized_chorus_chunk>*5, <thaumcraft:curio:5>*2],[],[],[], <potion:thaumcraft:fluxtaint>, false);
     addEChamberRecipe("chorusjuicing",20,[<minecraft:chorus_fruit_popped>*3, <minecraft:chorus_flower>%10],[<contenttweaker:taint_nutrients>%20,<minecraft:chorus_fruit>],[],[],[], <potion:minecraft:jump_boost>, false);
+    addEChamberRecipe("choruscrystals",80,[<integrateddynamics:crystalized_chorus_chunk>],[<contenttweaker:taint_nutrients>%80,<minecraft:chorus_fruit_popped>*6,<thaumicaugmentation:material:5>*8],[],[],[], <potion:minecraft:levitation>, false);
+    addEChamberRecipe("voidseedcloning", 100, [<thaumcraft:void_seed>*3],[<contenttweaker:taint_nutrients>,<thaumcraft:void_seed>, <minecraft:chorus_fruit_popped>*10],[],[],[],<potion:minecraft:blindness>, true);
+    addEChamberRecipe("voidmetal", 100, [<thaumcraft:ingot:1>],[<contenttweaker:taint_nutrients>,<thaumcraft:void_seed>, <contenttweaker:taint_tendril>],[],[],[<aspect:metallum>*8],<potion:minecraft:blindness>, true);
+    addEChamberRecipe("morb", 200, [<thermalexpansion:morb>],[<contenttweaker:taint_nutrients>*2,<thaumcraft:void_seed>, <witchery:null_catalyst>*12],[],[],[<aspect:vinculum>*5],<potion:minecraft:haste>, true);
+    addEChamberRecipe("null_leather", 200, [<witchery:nullified_leather>],[<contenttweaker:taint_nutrients>*2,<thaumcraft:void_seed>*2, <thaumicaugmentation:material:5>*6, <minecraft:leather>*2],[],[],[],<potion:minecraft:speed>, true);
     
-    
+    //Spoilage Input -> output recipes
+
+    val sd1 = mods.modularmachinery.RecipeBuilder.newBuilder("spoilage_dump_1", "entropy_chamber_t5", 1, 200000);
+    sd1.addItemInput(<witchery:null_catalyst>);
+    sd1.addItemOutput(<witchery:null_catalyst>);
+    sd1.build();
+
+    val sd2 = mods.modularmachinery.RecipeBuilder.newBuilder("spoilage_dump_1", "entropy_chamber_t5", 1, 200001);
+    sd2.addItemInput(<betternether:gray_mold>);
+    sd2.addItemOutput(<betternether:gray_mold>);
+    sd2.build();
+
+    val sd3 = mods.modularmachinery.RecipeBuilder.newBuilder("spoilage_dump_1", "entropy_chamber_t5", 1, 200002);
+    sd3.addItemInput(<contenttweaker:taint_tendril>);
+    sd3.addItemOutput(<contenttweaker:taint_tendril>);
+    sd3.build();
+
 
     addSpoilResultSimple(<betternether:gray_mold>,<tfc:food/olive>);
     addSpoilResult(<witchery:null_catalyst>,<contenttweaker:taint_nutrients>, 3500);
     addSpoilResult(<witchery:null_catalyst>, <thaumcraft:void_seed>, 18000);
     addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit>, 48000);
     addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit_popped>, 4500);
+    addSpoilResult(<witchery:null_catalyst>, <thaumicaugmentation:material:5>, 5500);
     addSpoilResult(<witchery:null_catalyst>, <integrateddynamics:crystalized_chorus_chunk>, 48000);
     addSpoilResult(<witchery:null_catalyst>, <minecraft:dragon_breath>, 8500);
     addSpoilResult(null, <contenttweaker:taint_tendril>, 3500);
     addSpoilResult(null, <contenttweaker:taint_goo>, 3500);
     addSpoilResult(<witchery:null_catalyst>, <contenttweaker:taint_goo>, 3500);
     addSpoilResult(<contenttweaker:taint_tendril>, <thaumcraft:curio:5>, 12000);
-    
+    addSpoilResult(<witchery:null_catalyst>,<betternether:bone_mushroom>, 2500);
 
 
     
