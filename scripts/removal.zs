@@ -402,7 +402,8 @@
 		<thaumcraft:phial>,
 		<botania:tinyplanetblock>,
 		<botania:manatablet>,
-		<botania:dye:*>
+		<botania:dye:*>,
+		<botania:pestleandmortar>
 	]{
 		recipes.remove(output);
 	}

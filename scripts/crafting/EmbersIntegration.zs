@@ -1,3 +1,4 @@
+#reloadable
 import mods.embers.Stamper;
 import mods.embers.HeatCoil;
 import mods.embers.Alchemy;
@@ -98,6 +99,8 @@ mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/rackwheel_pie
 mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/glass_pane>, <tfctech:ceramics/unfired/glass_pane>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/glass_block>, <tfctech:ceramics/unfired/glass_block>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/large_vessel>, <tfc:ceramics/unfired/large_vessel>, 200);
+mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/pot>, <tfc:ceramics/unfired/pot>, 60);
+mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/bowl>, <tfc:ceramics/unfired/bowl>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<minecraft:torch>*2, <minecraft:stick>, 200);
 
 

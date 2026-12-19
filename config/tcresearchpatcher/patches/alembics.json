@@ -16,11 +16,6 @@
             "value": 	
 				   ["thaumcraft:bettersmelter"]
             		
-        } ,
-		
- { "op":"add",
-                "path": "stages/3/recipes/1",
-            "value": 	
- ["thaumcraft:alembics 2.0"]}
+        } 
   ]}]
 

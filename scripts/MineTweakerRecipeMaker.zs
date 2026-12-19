@@ -73,6 +73,7 @@ recipes.addShapeless(<ic2:reactor_heat_vent>, [<ic2:heat_vent>, <ic2:crafting:7>
 
 // ================================================================================
 //#MARKER ADD SHAPED
+recipes.addShaped(<immersiveengineering:conveyor>.withTag({conveyorType: "immersiveengineering:conveyor"}) * 4, [[<botania:dye:12>, <botania:dye:12>, <botania:dye:12>], [<ore:straw>, <ore:straw>, <ore:straw>]]);
 recipes.addShaped(<pneumaticcraft:kerosene_lamp>, [[<ore:plateIron>], [<thaumcraft:focus_1>], [<ore:plateIron>]]);
 recipes.addShaped(<deeperdepths:chiseled_copper>, [[null, <immersiveengineering:metal_decoration0:4>, null], [<immersiveengineering:metal_decoration0:4>, <immersiveengineering:metal_decoration0:7>, <immersiveengineering:metal_decoration0:4>], [null, <immersiveengineering:metal_decoration0:4>, null]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:blockSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>]]);

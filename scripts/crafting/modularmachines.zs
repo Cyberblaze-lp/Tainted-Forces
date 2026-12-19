@@ -611,7 +611,7 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
                 val cap as IFood = itemNat.getCapability(CapabilityFood.CAPABILITY, null);
                 val R as long = cap.getRottenDate();
                 val T as long = CalendarTFC.PLAYER_TIME.getTicks();
-                val newDate as long = T+((1.0-freshness) * (R-T) as long);
+                val newDate as long = T-((0.87-freshness) * (R-T) as long);
                 cap.setCreationDate(newDate);
                 return itemMod.wrapper;
 
@@ -680,7 +680,7 @@ mods.modularmachinery.RecipeBuilder.newBuilder("basicQuicksilver", "calcifier_t0
 
 
     addSpoilResultSimple(<betternether:gray_mold>,<tfc:food/olive>);
-    addSpoilResult(<witchery:null_catalyst>,<contenttweaker:taint_nutrients>, 3500);
+    addSpoilResult(<witchery:null_catalyst>,<contenttweaker:taint_nutrients>, 10000);
     addSpoilResult(<witchery:null_catalyst>, <thaumcraft:void_seed>, 18000);
     addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit>, 48000);
     addSpoilResult(<witchery:null_catalyst>, <minecraft:chorus_fruit_popped>, 4500);

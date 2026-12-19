@@ -110,7 +110,9 @@ import mods.chisel.Carving;
     ]);
 
     addChiselGroup("alchStuff", [
-        <thaumcraft:metal_alchemical>, 
+        <thaumcraft:metal_alchemical>,
+        <thaumcraft:alembic>,
+        <thaumcraft:potion_sprayer>, 
         <modularmachinery:blockaspectproviderinput>,
         <modularmachinery:blockaspectprovideroutput>
     ]);
