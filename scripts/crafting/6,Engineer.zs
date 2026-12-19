@@ -22,6 +22,7 @@ mods.tconstruct.Casting.addBasinRecipe(<magneticraft:multiblock_parts:5>, <quark
 
 mods.tconstruct.Casting.addBasinRecipe(<thebetweenlands:rubber_block>, null, <liquid:rubber>, 1000, false, 160);
 mods.tconstruct.Casting.addTableRecipe(<immersiveintelligence:material_plate:6>, null, <liquid:latex>, 250, false, 160);
+mods.tconstruct.Casting.addTableRecipe(<thaumcraft:tallow>, null, <liquid:lubricant>, 100, false, 160);
 
 
 
@@ -34,21 +35,8 @@ mods.immersiveengineering.Crusher.addRecipe(<appliedenergistics2:material:45>, <
 
 //QoL and automation recipes
 
-
-
-
-
-
-//misc recipes
-recipes.addShapeless(<immersiveintelligence:printed_page:1>.withTag({display: {Lore: ["The very paper seems to twist and warp around the symbols and pictograms describing this feat of eldritch engineering"], Name: "Tesseract Plans"}, text: "fwy yn mil a chwalu ei yna, itilaer ein orchudd i hunain eu amlygu rywun i rhaid, dduwiol yn ddod i           ________            \\______/                         .  | ;V; |  Sre'nut alse't          _|___|_  Ne                      | \\  /. | surai'inos r'ed        |   °~ | Ddiarc Laidromirp    |_/_\\_|                                                               __;A;__ /______\\Rezilib'atsliev         T'I ILODDA       TI IL'ODDAef wadd'r ddeoresma ddewid i lewhcmydd ry neh iar rwam       "}), [<immersiveintelligence:printed_page:3>.withTag({RepairCost: 0, display: {Lore: ["Even though the ink is faded beyond recognition, you could swear you can feel reality curling around where the symbols used to be. Perhaps a deeper understanding of the fabric of Reality itself may allow you to decipher it against all odds.... "], Name: "Mangled Tesseract Plans"}}).onlyWithTag({RepairCost: 0, display: {Lore: ["Even though the ink is faded beyond recognition, you could swear you can feel reality curling around where the symbols used to be. Perhaps a deeper understanding of the fabric of Reality itself may allow you to decipher it against all odds.... "], Name: "Mangled Tesseract Plans"}}),<astralsorcery:itemusabledust:1>,<botania:lightrelay>,<astralsorcery:iteminfusedglass>.reuse(),<botania:dice>]);
-recipes.addShaped(<ic2:thick_neutron_reflector>, [[null, <ore:ingotHOPGraphite>, null],[<ic2:neutron_reflector>, <ore:plateBeryllium>, <ic2:neutron_reflector>], [null, <ore:ingotHOPGraphite>, null]]);
-recipes.addShaped(<ic2:neutron_reflector>, [[<ore:dustTungsten>, <ore:dustCoal>, <ore:dustTungsten>],[<ore:dustCoal>, <ore:plateZinc>, <ore:dustCoal>], [<ore:dustTungsten>, <ore:dustCoal>, <ore:dustTungsten>]]);
-
 //Fusion fuel changes
 
-mods.immersiveengineering.Mixer.addRecipe(<liquid:ic2heavy_water>*4000, <liquid:salt_water>*4000, [<tfc:sea_ice>*20,<botania:rune>,<astralsorcery:itemtunedcelestialcrystal>.withTag({astralsorcery: {constellationName: "astralsorcery.constellation.octans", crystalProperties: {collectiveCapability: 100, size: 900}}})] , 1000);
-mods.thermalexpansion.Refinery.addRecipe(<liquid:heavywater> * 10000, <astralsorcery:itemrockcrystalsimple>.withTag({astralsorcery: {crystalProperties: {collectiveCapability: 20, size: 200, fract: 0, purity: 20, sizeOverride: -1}}}), <liquid:ic2heavy_water> * 4000, 5000);
-mods.jei.JEI.addDescription(<liquid:ic2heavy_water>, "The crystal used in its creation needs to be max Size and Cutting, and attuned to Octans. Purity does not matter.");
 
 
 

@@ -10,11 +10,11 @@ import mods.terrafirmacraft.Barrel;
 import mods.thaumcraft.SalisMundus;
 import mods.firmalife.Oven;
 import mods.immersiveintelligence.ChemicalBath;
-import mods.astralsorcery.Grindstone;
+import moretweaker.betweenlands.Mortar;
 import native.net.dries007.tfc.api.recipes.heat.HeatRecipeSimple;
 import native.net.dries007.tfc.api.registries.TFCRegistries;
-mods.immersiveintelligence.ChemicalBath.addRecipe(<ore:stoneMarble>, <astralsorcery:blockmarble>, <liquid:hydrofluoric_acid>*50, 3000, 30);
-
+import native.thebetweenlands.common.BetweenlandsAPI;
+import native.thebetweenlands.common.recipe.mortar.PestleAndMortarRecipe;
 
 mods.immersiveengineering.Squeezer.addRecipe(null,<liquid:plantoil>*120,<ore:seed>, 2500);
 
@@ -93,26 +93,24 @@ Welding.addRecipe("diairondrill",<immersiveengineering:drillhead:1>, <tfcthings:
 Welding.addRecipe("diasteeldrill",<immersiveengineering:drillhead>, <tfcthings:diamond_grit>, <immersiveintelligence:drillhead:2>, 4);
 
 
-Grindstone.addRecipe(<tfc:ore/saltpeter>, <tfc:powder/saltpeter>*3, 0.5f);
-Grindstone.addRecipe(<tfc:ore/cinnabar>, <minecraft:redstone>*4, 0.5f);
-Grindstone.addRecipe(<tfc:ore/cryolite>, <minecraft:redstone>*4, 0.5f);
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe(PestleAndMortarRecipe( (<tfc:powder/saltpeter>*3).native,<tfc:ore/saltpeter>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe(PestleAndMortarRecipe((<minecraft:redstone>*4).native,<tfc:ore/cinnabar>.native ));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe(PestleAndMortarRecipe( (<minecraft:redstone>*4).native,<tfc:ore/cryolite>.native));
 
-Grindstone.addRecipe(<tfc:ore/halite>, <tfc:powder/salt>*2, 0.5f);
-Grindstone.addRecipe(<tfc:rock/rocksalt>, <tfc:powder/salt>, 0.5f);
-Grindstone.addRecipe(<tfc:ore/kimberlite>, <tfc:gem/diamond:2>, 0.5f);
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe( (<tfc:powder/salt>*2).native,<tfc:ore/halite>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe( <tfc:powder/salt>.native,<tfc:rock/rocksalt>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe( <tfc:gem/diamond:2>.native,<tfc:ore/kimberlite>.native));
 
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:ore/graphite>.native, (<tfc:powder/graphite>*3).native));
 
-Grindstone.addRecipe(<tfc:ore/lapis_lazuli>, <tfc:powder/lapis_lazuli>, 0.0f);
-Grindstone.addRecipe(<tfc:ore/graphite>, <tfc:powder/graphite>*3, 0.5f);
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe( <tfc:powder/charcoal>.native,<minecraft:coal:1>.native));
 
-Grindstone.addRecipe(<minecraft:coal:1>, <tfc:powder/charcoal>, 0.0f);
-
-Grindstone.addRecipe(<tfc:food/barley_grain>, <tfc:food/barley_flour>, 0.5f);
-Grindstone.addRecipe(<tfc:food/maize_grain>, <tfc:food/cornmeal_flour>, 0.5f);
-Grindstone.addRecipe(<tfc:food/oat_grain>, <tfc:food/oat_flour>, 0.5f);
-Grindstone.addRecipe(<tfc:food/rice_grain>, <tfc:food/rice_flour>, 0.5f);
-Grindstone.addRecipe(<tfc:food/rye_grain>, <tfc:food/rye_flour>, 0.5f);
-Grindstone.addRecipe(<tfc:food/wheat_grain>, <tfc:food/wheat_flour>, 0.5f);
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/barley_flour>.native, <tfc:food/barley_grain>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/cornmeal_flour>.native, <tfc:food/maize_grain>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/oat_flour>.native, <tfc:food/oat_grain>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/rice_flour>.native, <tfc:food/rice_grain>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/rye_flour>.native, <tfc:food/rye_grain>.native));
+BetweenlandsAPI.getInstance().registerPestleAndMortarRecipe( PestleAndMortarRecipe(<tfc:food/wheat_flour>.native, <tfc:food/wheat_grain>.native));
 
 
 
@@ -240,8 +238,6 @@ mods.terrafirmacraft.Barrel.addRecipe("flux_automation_0", <ore:sand>, <liquid:f
 mods.terrafirmacraft.Barrel.addRecipe("flux_automation_1", <embers:dust_metallurgic>, <liquid:flux_goo> * 500,<tfc:powder/flux>*10,null, 1);
 mods.terrafirmacraft.Barrel.addRecipe("flux_automation_2", <embers:alchemic_waste>, <liquid:flux_goo> * 500,<tfc:powder/flux>*4,null, 2);
 mods.terrafirmacraft.Barrel.addRecipe("wood replacement", <betternether:nether_reed>*4, <liquid:olive_oil> * 5,<betternether:reeds_block>,null, 2);
-
-mods.terrafirmacraft.Barrel.addRecipe("aquamarine", <tfc:gem/beryl:3>, <liquid:salt_water> * 500,<astralsorcery:itemcraftingcomponent>*3,null, 6);
 //use cobalt and ardite for red and blue steel
 
 Alloy.addAlloy("weak_red_steel").addMetal("steel", 0.5, 0.65).addMetal("red_alloy", 0.1, 0.2).addMetal("ardite", 0.2, 0.3).build();

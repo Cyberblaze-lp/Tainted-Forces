@@ -16,6 +16,8 @@ import native.net.dries007.tfc.objects.entity.animal.EntityChickenTFC;
 import native.net.dries007.tfc.objects.entity.animal.EntityCowTFC;
 import native.net.dries007.tfc.objects.entity.animal.EntitySheepTFC;
 import crafttweaker.entity.IEntityAnimal;
+import crafttweaker.entity.IEntityItem;
+import crafttweaker.item.IItemStack;
 
 //Applies potion effects to entities upon spawning
 //i thought RotM covered this but here we are
@@ -41,7 +43,8 @@ function isTainted(entity as IEntityLivingBase) as bool{
 }
 
 //stupid band-aid fix: makes taint swarms able to properly fly again by applying constant levitation.
-events.onEntityJoinWorld(function(event as crafttweaker.event.EntityJoinWorldEvent){
+events.onEntityJoinWorld(function(event as crafttweaker.event.EntityJoinWorldEvent)
+{
     if (event.entity.hasDefinition(<entity:thaumcraft:taintswarm>))
     {
         val levi1 = <potion:minecraft:levitation>.makePotionEffect(999999, 0 ,false, false) as IPotionEffect;
@@ -49,29 +52,46 @@ events.onEntityJoinWorld(function(event as crafttweaker.event.EntityJoinWorldEve
         val entity as IEntityLivingBase = event.entity;
         entity.addPotionEffect(levi1);
         entity.addPotionEffect(levi2);
-    }
-
-    if !(event.entity.hasDefinition(<entity:thaumcraft:taintseed>))
-    {
         return;
     }
-    if (event.entity.tags has "nest")
+    if (event.entity.hasDefinition(<entity:thaumcraft:taintseed>))
     {
-        val Xpos = event.entity.x; 
-        val Ypos = event.entity.y; 
-        val Zpos = event.entity.z; 
-        val dist = 2.0d;
-        val Entities = event.entity.world.getEntitiesWithinAABB(IAxisAlignedBB.create(Xpos - dist, Ypos+0.5d - dist, Zpos - dist, Xpos + dist, Ypos+0.5d + dist, Zpos + dist));
-
-        for entity in Entities
+        if (event.entity.tags has "nest")
         {
-            if (entity.hasDefinition(<entity:thaumcraft:taintseed>) && !(entity.tags has "nest"))
+            val Xpos = event.entity.x; 
+            val Ypos = event.entity.y; 
+            val Zpos = event.entity.z; 
+            val dist = 2.0d;
+            val Entities = event.entity.world.getEntitiesWithinAABB(IAxisAlignedBB.create(Xpos - dist, Ypos+0.5d - dist, Zpos - dist, Xpos + dist, Ypos+0.5d + dist, Zpos + dist));
+
+            for entity in Entities
             {
-                entity.setDead();
-                return;
+                if (entity.hasDefinition(<entity:thaumcraft:taintseed>) && !(entity.tags has "nest"))
+                {
+                    entity.setDead();
+                    return;
+                }
             }
         }
+        return;
     }
+    if(event.entity instanceof IEntityItem)
+    {
+        val itemEntity as IEntityItem= event.entity;
+        if !itemEntity.item.isRotten()
+        {
+            return;
+        }
+        val newItem as IItemStack= scripts.crafting.modularmachines.recipeSpoilMap[itemEntity.item.definition.id+toString(itemEntity.item.damage)];
+        if isNull(newItem)
+        {
+            return;
+        }
+        itemEntity.native.setItem((newItem*itemEntity.item.amount).native);
+        return;
+    }
+
+    
 
 });
 

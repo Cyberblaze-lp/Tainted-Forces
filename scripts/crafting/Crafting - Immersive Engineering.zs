@@ -104,7 +104,7 @@ import mods.advancedrocketry.ArcFurnace;
 	mods.immersiveengineering.Mixer.addRecipe(<liquid:vinegar> * 1000, <liquid:rye_whiskey> * 1000, [<ore:categoryFruit> * 10], 1024);
 	
 	//Limewater
-	mods.immersiveengineering.Mixer.addRecipe(<liquid:limewater> * 1000, <liquid:water> * 1000, [<ore:dustFlux> * 2], 512);
+	mods.immersiveengineering.Mixer.addRecipe(<liquid:limewater> * 1000, <liquid:water> * 1000, [<ore:dustFlux> * 2], 5);
 	
 	//Tannin
 	mods.immersiveengineering.Mixer.addRecipe(<liquid:tannin> * 1000, <liquid:water> * 1000, [<ore:logWoodTannin>], 1024);

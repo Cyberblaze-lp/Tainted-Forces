@@ -3,7 +3,7 @@ import mods.thaumcraft.Infusion;
 import mods.thaumcraft.Crucible;
 import mods.thaumcraft.ArcaneWorkbench;
 import mods.botaniatweaks.Agglomeration;
-import mods.astralsorcery.Altar;
+
 
 
 
@@ -30,66 +30,6 @@ mods.thaumcraft.Infusion.registerRecipe("waystones2", "BASEELDRITCH", <thebetwee
 //Si'vlu Recipes
 mods.botania.ManaInfusion.addInfusion(<botania:manaresource>, <ore:ingetAnyBronze>, 4000);
 mods.botania.ManaInfusion.addInfusion(<botania:manaresource:17>*3, <ore:ingotCopper>, 3000);
-
-			
-			
-			
-Agglomeration.addRecipe(<tconstruct:materials:50>,[<minecraft:skull:3>,<ore:dustAstralStarmetal>,<embers:seed_gold>],200000,0x555555,0xFFFF00,<ore:blockGold>,<ore:blockSeared>,<astralsorcery:blockworldilluminator>,null,null,<botania:quartztypedark>);
-Agglomeration.addRecipe(<astralsorcery:blockblackmarble>*8,[<minecraft:fire_charge>,<astralsorcery:blockmarble>*8,<ore:dustAsh>],100000,0xFFFFFF,0xFF8700,<ore:blockCoal>,<ore:obsidian>,<minecraft:magma>,null,null,null);
-
-
-
-
-
-
-
-
-
-
-
-mods.astralsorcery.Altar.addTraitAltarRecipe("tainted-forces:shaped/internal/altar/ultimate_circuits", <pneumaticcraft:printed_circuit_board>*24, 10000, 100, [
-  <appliedenergistics2:material:12>, <appliedenergistics2:material:12>, <appliedenergistics2:material:12>,
-  <appliedenergistics2:material:24>, <astralsorcery:itemtunedcelestialcrystal>.withTag({astralsorcery: {trait: "astralsorcery.constellation.alcara", crystalProperties: {collectiveCapability: 100, size: 900, fract: 0, sizeOverride: -1}}}),<appliedenergistics2:material:23>,
-  <astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,
-  null,null,null,null,
-  null,null, <appliedenergistics2:material:12>,<appliedenergistics2:material:12>,
-  <astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,
-  null,null,null,<appliedenergistics2:material:24>,<appliedenergistics2:material:23>,null
-  
-
-],
-"astralsorcery.constellation.alcara");
-
-mods.astralsorcery.Altar.addTraitAltarRecipe("tainted-forces:shaped/internal/altar/ultimate_circuits", <pneumaticcraft:transistor>*12, 10000, 100, [
-  <appliedenergistics2:material:12>, <appliedenergistics2:material:12>, <appliedenergistics2:material:12>,
-  <appliedenergistics2:material:24>, <astralsorcery:itemtunedcelestialcrystal>.withTag({astralsorcery: {constellationName: "astralsorcery.constellation.octans", crystalProperties: {collectiveCapability: 100, size: 900, sizeOverride: -1}}}),<appliedenergistics2:material:23>,
-  <astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,
-  null,null,null,null,
-  null,null, <appliedenergistics2:material:12>,<appliedenergistics2:material:12>,
-  <astralsorcery:iteminfusedglass>,<astralsorcery:iteminfusedglass>,
-  null,null,null,<appliedenergistics2:material:24>,<appliedenergistics2:material:23>,null
-  
-
-],
-"astralsorcery.constellation.octans");
-mods.thermalexpansion.Centrifuge.addRecipe([<mekanism:controlcircuit:3>*12,<astralsorcery:itemrockcrystalsimple>.withTag({astralsorcery: {crystalProperties: {collectiveCapability: 10, size: 20, fract: 0, purity: 10, sizeOverride: -1}}}) ],<pneumaticcraft:transistor>*12, null, 5000);
-mods.thermalexpansion.Centrifuge.addRecipe([<mekanism:controlcircuit:3>*24,<astralsorcery:itemrockcrystalsimple>.withTag({astralsorcery: {crystalProperties: {collectiveCapability: 10, size: 20, fract: 0, purity: 10, sizeOverride: -1}}}) ],<pneumaticcraft:printed_circuit_board>*24, null, 5000);
-
-
-<pneumaticcraft:printed_circuit_board>.displayName = "Rough Ultimate Circuit";
-<pneumaticcraft:transistor>.displayName = "Coarse Ultimate Circuit";
-
-<astralsorcery:blockattunementaltar>.addTooltip(format.yellow("Can be automated"));
-<astralsorcery:blockmachine:1>.addTooltip(format.yellow("Can be automated"));
-
-mods.jei.JEI.addDescription(<pneumaticcraft:printed_circuit_board>, ["The crystal used to craft this needs to be max Size and Cutting, and be attuned to Alcara. Purity does not matter.","You can either use this right away, or centrifuge it to get the crystal back. Well, what's left of it, anyway.","The crystal can then be re-grown, converted, attuned, cut, etc., forming a closed loop."]);
-mods.jei.JEI.addDescription(<pneumaticcraft:transistor>, ["The crystal used to craft this needs to be max Size and Cutting, and be attuned to Octans. Purity does not matter.","You can either use this right away, or centrifuge it to get the crystal back. Well, what's left of it, anyway.","The crystal can then be re-grown, converted, attuned, cut, etc., forming a closed loop."]);
-
-
-
-
-
-
 
 mods.bloodmagic.BloodAltar.addRecipe(<bloodmagic:slate>, <minecraft:netherrack>, 0, 1000,40,40);
 mods.bloodmagic.BloodAltar.addRecipe(<bloodmagic:slate:1>, <thebetweenlands:betweenstone>, 1, 2000,80,70);

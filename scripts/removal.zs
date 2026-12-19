@@ -39,7 +39,6 @@
 		<advancedrocketry:solargenerator>,
 		<advancedrocketry:solarpanel>,
 		<advancedrocketry:thermite>,
-		<astralsorcery:blockblackmarble>,
 		<bloodmagic:altar>,
 		<deeperdepths:chiseled_copper:*>,
 		<immersiveengineering:metal_decoration0:7>,

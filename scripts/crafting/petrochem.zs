@@ -7,13 +7,13 @@ import mods.immersiveintelligence.Coagulator;
 import moretweaker.betweenlands.Purifier;
 
 
-mods.immersivepetroleum.Distillation.addRecipe([<liquid:stagnant_water>*5, <liquid:lubricant> * 8, <liquid:diesel> * 5,<liquid:lpg>*2], [<tfc:powder/coke>, <thebetweenlands:mud>], <liquid:oil>*20, 500, 10, [0.05, 0.1]);
+mods.immersivepetroleum.Distillation.addRecipe([<liquid:stagnant_water>*50, <liquid:lubricant> * 80, <liquid:diesel> * 50,<liquid:lpg>*20], [<tfc:powder/coke>, <thebetweenlands:mud>], <liquid:oil>*200, 500, 10, [0.05, 0.1]);
 mods.immersivepetroleum.Distillation.addRecipe([<liquid:stagnant_water>*10, <liquid:ammonia> * 25,<liquid:methanol>*15, <liquid:carbon_monoxide>*5], [<thebetweenlands:sludge_ball>], <liquid:fog>*100, 500, 10, [0.05]);
 mods.immersivepetroleum.Distillation.addRecipe([ <liquid:nitrogen> * 80, <liquid:oxygen> * 19,<liquid:carbon_dioxide>*1], [], <liquid:ic2air>*100, 500, 10, []);
 mods.immersivepetroleum.Distillation.addRecipe([ <liquid:water>*90,<liquid:vinegar>*10], [], <liquid:swamp_water>*100, 500, 10, []);
 mods.immersivepetroleum.Distillation.addRecipe([ <liquid:kerosene>*30,<liquid:refined_oil>*20, <liquid:gasoline>*50], [<thebetweenlands:sludge_ball>], <liquid:diesel>*100, 500, 50, [0.2]);
 
-mods.immersiveengineering.Mixer.addRecipe(<liquid:oil>*2000, <liquid:limewater>*2000,[<thebetweenlands:items_misc:26>], 5000);
+mods.immersiveengineering.Mixer.addRecipe(<liquid:oil>*500, <liquid:limewater>*500,[<thebetweenlands:items_misc:26>], 100);
 
 mods.immersiveintelligence.Coagulator.addRecipe(<thebetweenlands:sulfur_block>*2, <liquid:refined_oil>*3000, <liquid:fog>*10000, 10000, 400);
 mods.immersiveintelligence.Coagulator.addRecipe(<thebetweenlands:sulfur_block>*2, <liquid:refined_oil>*6000, <liquid:steam>*10000, 10000, 400);

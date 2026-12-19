@@ -137,9 +137,13 @@ mods.tconstruct.Alloy.addRecipe(<liquid:dawnstone> * 1, [<liquid:gold> * 1, <liq
 mods.tconstruct.Alloy.addRecipe(<liquid:steel> * 1, [<liquid:iron> * 1, <liquid:blazing_blood> * 10, <liquid:limewater>*10]);
 
 brewing.addBrew(<minecraft:potion>.withTag({Potion: "minecraft:awkward"}), <betternether:gray_mold>, <minecraft:potion>.withTag({Potion: "minecraft:healing"}));
+brewing.addBrew(<minecraft:potion>.withTag({Potion: "minecraft:awkward"}), <witchery:null_catalyst>, <minecraft:potion>.withTag({Potion: "witchery:slow_falling"}));
+brewing.addBrew(<minecraft:potion>.withTag({Potion: "minecraft:awkward"}), <minecraft:chorus_fruit_popped>, <minecraft:potion>.withTag({Potion: "cofhcore:levitation"}));
 
-
-
+brewing.addBrew(<minecraft:potion>.withTag({Potion: "witchery:slow_falling"}), <minecraft:gunpowder>, <minecraft:splash_potion>.withTag({Potion: "witchery:slow_falling"}));
+brewing.addBrew(<minecraft:potion>.withTag({Potion: "witchery:long_slow_falling"}), <minecraft:gunpowder>, <minecraft:splash_potion>.withTag({Potion: "witchery:long_slow_falling"}));
+brewing.addBrew(<minecraft:splash_potion>.withTag({Potion: "witchery:slow_falling"}), <minecraft:dragon_breath>, <minecraft:lingering_potion>.withTag({Potion: "witchery:slow_falling"}));
+brewing.addBrew(<minecraft:splash_potion>.withTag({Potion: "witchery:long_slow_falling"}), <minecraft:dragon_breath>, <minecraft:lingering_potion>.withTag({Potion: "witchery:long_slow_falling"}));
 
 
 mods.embers.DawnstoneAnvil.add([<tfc:brass_mechanisms>*3],<ore:ingotBrass>,<tfc:brass_mechanisms>);
