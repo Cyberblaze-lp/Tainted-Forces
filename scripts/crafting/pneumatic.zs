@@ -1,9 +1,14 @@
+#reloadable
 import mods.immersiveintelligence.ChemicalBath;
-
 import mods.terrafirmacraft.Barrel;
 import mods.integrateddynamics.Squeezer;
 
 mods.pneumaticcraft.liquidfuel.addFuel(<liquid:steam>, 5000);
+mods.pneumaticcraft.liquidfuel.addFuel(<liquid:hydrogen>, 20000);
+mods.pneumaticcraft.liquidfuel.addFuel(<liquid:liquidethene>, 200000);
+mods.pneumaticcraft.liquidfuel.addFuel(<liquid:olive_oil>, 200000);
+mods.pneumaticcraft.liquidfuel.addFuel(<liquid:ethanol>, 20000);
+mods.pneumaticcraft.liquidfuel.addFuel(<liquid:methanol>, 20000);
 
 
 mods.immersiveintelligence.ChemicalBath.addRecipe(<pneumaticcraft:empty_pcb>, <immersiveintelligence:material:6>, <liquid:etching_acid>*300, 24000, 200);

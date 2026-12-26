@@ -99,8 +99,10 @@ mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/rackwheel_pie
 mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/glass_pane>, <tfctech:ceramics/unfired/glass_pane>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfctech:ceramics/mold/glass_block>, <tfctech:ceramics/unfired/glass_block>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/large_vessel>, <tfc:ceramics/unfired/large_vessel>, 200);
+mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/vessel>, <tfc:ceramics/unfired/vessel>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/pot>, <tfc:ceramics/unfired/pot>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/bowl>, <tfc:ceramics/unfired/bowl>, 60);
+mods.inworldcrafting.FireCrafting.addRecipe(<tfc:ceramics/fired/spindle>, <tfc:ceramics/unfired/spindle>, 60);
 mods.inworldcrafting.FireCrafting.addRecipe(<minecraft:torch>*2, <minecraft:stick>, 200);
 
 
@@ -138,6 +140,19 @@ mods.embers.DawnstoneAnvil.add([<tfc:metal/ingot/blue_steel>, <tfc:metal/nugget/
 
 mods.tconstruct.Alloy.addRecipe(<liquid:dawnstone> * 1, [<liquid:gold> * 1, <liquid:blazing_blood> * 50]);
 mods.tconstruct.Alloy.addRecipe(<liquid:steel> * 1, [<liquid:iron> * 1, <liquid:blazing_blood> * 10, <liquid:limewater>*10]);
+
+mods.tconstruct.Alloy.addRecipe(<liquid:glass> * 300, [<liquid:obsidian> * 50, <liquid:brine> * 5]);
+mods.tconstruct.Alloy.addRecipe(<liquid:obsidian> *10, [<liquid:lava> * 10, <liquid:water> * 10]);
+mods.tconstruct.Alloy.addRecipe(<liquid:obsidian> *10, [<liquid:lava> * 10, <liquid:salt_water> * 10]);
+mods.tconstruct.Alloy.addRecipe(<liquid:stone> *1000, [<liquid:lava> * 100, <liquid:blazing_blood> * 10]);
+
+mods.tconstruct.Alloy.addRecipe(<liquid:unknown> *432, [<liquid:cobalt>*201, <liquid:titanium>*288]);
+mods.tconstruct.Alloy.addRecipe(<liquid:unknown> *432, [<liquid:cobalt>*201, <liquid:steel>*144]);
+mods.tconstruct.Alloy.addRecipe(<liquid:weak_blue_steel> *576, [<liquid:cobalt>*200, <liquid:titanium> * 288,<liquid:steel>*144]);
+
+
+
+
 
 brewing.addBrew(<minecraft:potion>.withTag({Potion: "minecraft:awkward"}), <betternether:gray_mold>, <minecraft:potion>.withTag({Potion: "minecraft:healing"}));
 brewing.addBrew(<minecraft:potion>.withTag({Potion: "minecraft:awkward"}), <witchery:null_catalyst>, <minecraft:potion>.withTag({Potion: "witchery:slow_falling"}));

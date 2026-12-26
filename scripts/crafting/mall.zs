@@ -1,4 +1,5 @@
 #priority 100
+#reloadable
 import crafttweaker.item.IItemStack;
 import crafttweaker.item.IIngredient;
 import crafttweaker.item.IItemDefinition;
@@ -123,6 +124,13 @@ import mods.chisel.Carving;
         <mysticalmechanics:gear_gold_on>,
         <rustichromia:mech_torch>,
         <rustichromia:mech_torch_toggle>
+    ]);
+    addChiselGroup("gadgets", [
+        <buildinggadgets:buildingtool>.withTag({blockstate: {Name: "minecraft:air"}}),
+        <buildinggadgets:copypastetool>.withTag({mode: "Copy"}),
+        <buildinggadgets:destructiontool>.withTag({overlay: 1 as byte, fuzzy: 1 as byte}),
+        <buildinggadgets:exchangertool>.withTag({blockstate: {Name: "minecraft:air"}})
+        
     ]);
 
     addChiselGroup("lamiDucts", [<thermaldynamics:duct_16:6>, <thermaldynamics:duct_16:7>]);

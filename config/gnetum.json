@@ -136,6 +136,12 @@
     }
   },
   "mapModdedElementsPre": {
+    "gnetum_unknown": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
     "theimpossiblelibrary": {
       "enabled": {
         "value": "AUTO"
@@ -144,6 +150,12 @@
     }
   },
   "mapModdedElementsPost": {
+    "gnetum_unknown": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
     "theimpossiblelibrary": {
       "enabled": {
         "value": "AUTO"

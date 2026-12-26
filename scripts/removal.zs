@@ -40,10 +40,9 @@
 		<advancedrocketry:solarpanel>,
 		<advancedrocketry:thermite>,
 		<bloodmagic:altar>,
-		<deeperdepths:chiseled_copper:*>,
-		<immersiveengineering:metal_decoration0:7>,
 		<bloodmagic:soul_forge>,
 		<bloodmagic:soul_snare>,
+		<botania:alchemycatalyst>,
 		<botania:altar>,
 		<botania:autocraftinghalo>,
 		<botania:corporeacrystalcube>,
@@ -53,20 +52,24 @@
 		<botania:corporearetainer>,
 		<botania:corporeaspark:1>,
 		<botania:corporeaspark>,
-		<botania:spark>,
-		<botania:lightlauncher>,
-		<botania:lightrelay:*>,
 		<botania:craftinghalo>,
+		<botania:dye:*>,
 		<botania:fertilizer>,
 		<botania:forestdrum:1>,
 		<botania:forestdrum:2>,
 		<botania:grasshorn:1>,
 		<botania:grasshorn:2>,
 		<botania:lens:0>,
+		<botania:lightlauncher>,
+		<botania:lightrelay:*>,
+		<botania:manatablet>,
 		<botania:miniisland:*>,
 		<botania:opencrate:1>,
+		<botania:pestleandmortar>,
 		<botania:pylon>,
+		<botania:spark>,
 		<botania:spreader>,
+		<botania:tinyplanetblock>,
 		<botania:twigwand>,
 		<camping:campfire_cook>,
 		<camping:campfire_wood_off>,
@@ -81,6 +84,7 @@
 		<cyberware:radio_post>,
 		<cyberware:scanner>,
 		<cyberware:surgery_chamber>,
+		<deeperdepths:chiseled_copper:*>,
 		<extrautils2:analogcrafter>,
 		<extrautils2:angelring:*>,
 		<extrautils2:crafter>,
@@ -161,6 +165,7 @@
 		<immersiveengineering:metal_decoration0:3>,
 		<immersiveengineering:metal_decoration0:4>,
 		<immersiveengineering:metal_decoration0:5>,
+		<immersiveengineering:metal_decoration0:7>,
 		<immersiveengineering:metal_device0:5>,
 		<immersiveengineering:metal_device1:13>,
 		<immersiveengineering:metal_device1:13>,
@@ -267,7 +272,7 @@
 		<minecraft:minecart>,
 		<minecraft:piston>,
 		<minecraft:rail>,
-		<minecraft:shield>, // shields are a bit cheap for the 100% protection they give.
+		<minecraft:shield>, 
 		<minecraft:stone_axe>,
 		<minecraft:stone_hoe>,
 		<minecraft:stone_pickaxe>,
@@ -376,6 +381,7 @@
 		<tfctech:smeltery_firebox>,
 		<thaumcraft:metal_alchemical>,
 		<thaumcraft:mind>,
+		<thaumcraft:phial>,
 		<thaumcraft:plate:2>,
 		<thaumcraft:plate:3>,
 		<thaumcraft:thaumium_boots>,
@@ -398,12 +404,7 @@
 		<thermaldynamics:relay>,
 		<thermalfoundation:material:513>,
 		<thermalfoundation:material:514>,
-		<thermalfoundation:material:515>,
-		<thaumcraft:phial>,
-		<botania:tinyplanetblock>,
-		<botania:manatablet>,
-		<botania:dye:*>,
-		<botania:pestleandmortar>
+		<thermalfoundation:material:515>
 	]{
 		recipes.remove(output);
 	}
@@ -418,8 +419,7 @@
 		"minecraft:stone_pressure_plate",
 		"railcraft:dust#7$1",
 		"railcraft:locomotive_steam_solid#0$1",
-		"railcraft:charge#2$1",
-		"railcraft:charge#4$1",
+		
 
 		//Too cheap plate recipes
 		"unidict:platebrass_x3_shape.aaa",
@@ -681,6 +681,8 @@
 		<railcraft:charge>,
 		<railcraft:charge:1>,
 		<railcraft:charge:2>,
+		<tfc:quern>,
+		<tfc:handstone>
 	]{
 		mods.jei.JEI.removeAndHide(item);
 	}

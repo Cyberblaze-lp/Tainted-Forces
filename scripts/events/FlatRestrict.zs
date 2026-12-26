@@ -44,13 +44,26 @@ for block in [
 	<minecraft:stone_pressure_plate>,
 	<minecraft:wooden_pressure_plate>,
 	<minecraft:light_weighted_pressure_plate>,
-	<minecraft:heavy_weighted_pressure_plate>
+	<minecraft:heavy_weighted_pressure_plate>,
+	<advancedrocketry:monitoringstation>,
+	<immersiveengineering:metal_decoration0>,
+	<immersiveengineering:metal_decoration1>,
+	<immersiveengineering:metal_decoration2>,
 ]
 {
     AllowedTEs[(block as IBlock).definition] = true;
 }
 AllowedTEs[<blockstate:tfc:placed_item_flat>.block.definition] = true;
 AllowedTEs[<blockstate:sync:block_multi>.block.definition] = true;
+
+static deniedNonTEs as bool[IBlockDefinition] = {};
+for block in[
+	<ldpipes:long_distance_fluid_pipeline>,
+	<ldpipes:long_distance_item_pipeline>
+]
+{
+    deniedNonTEs[(block as IBlock).definition] = true;
+}
 
 function isYDenied(block as IBlock, world as IWorld, position as IBlockPos) as bool
 {
@@ -62,6 +75,10 @@ function isYDenied(block as IBlock, world as IWorld, position as IBlockPos) as b
     {
         return false;
     }
+	if !isNull(deniedNonTEs[block.definition])
+	{
+		return true;
+	}
 	
     if !block.definition.native.hasTileEntity()
     {

@@ -27,6 +27,7 @@ recipes.removeShaped(<immersiveengineering:wooden_device0>, [[<ore:plankTreatedW
 
 // ================================================================================
 //#MARKER ADD SHAPELESS
+recipes.addShapeless(<minecraft:redstone>, [<extrautils2:redorchid>]);
 recipes.addShapeless(<botania:dye:3> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>, <ore:petalMagenta>, <ore:petalWhite>]);
 recipes.addShapeless(<botania:dye:6> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalYellow>, <ore:petalMagenta>, <ore:petalWhite>]);
 recipes.addShapeless(<botania:dye:7> , [<ore:bowl>.reuse(), <minecraft:flint>.reuse(), <ore:petalCyan>, <ore:petalMagenta>, <ore:petalYellow>, <ore:petalWhite>]);
@@ -73,7 +74,14 @@ recipes.addShapeless(<ic2:reactor_heat_vent>, [<ic2:heat_vent>, <ic2:crafting:7>
 
 // ================================================================================
 //#MARKER ADD SHAPED
-recipes.addShaped(<immersiveengineering:conveyor>.withTag({conveyorType: "immersiveengineering:conveyor"}) * 4, [[<botania:dye:12>, <botania:dye:12>, <botania:dye:12>], [<ore:straw>, <ore:straw>, <ore:straw>]]);
+recipes.addShaped(<thebetweenlands:pestle>, [[<ore:stickWood>], [<ore:cobblestone>], [<ore:cobblestone>]]);
+recipes.addShaped(<thebetweenlands:mortar>, [[<ore:cobblestone>, null, <ore:cobblestone>], [<ore:cobblestone>, <ore:cobblestone>, <ore:cobblestone>], [<ore:stickWood>, null, <ore:stickWood>]]);
+recipes.addShaped(<advancedrocketry:advrocketmotor>, [[<embers:blasting_core>, <thaumcraft:metal_alchemical_advanced>, <embers:blasting_core>], [<embers:blasting_core>, <ore:plateBlueSteel>, <embers:blasting_core>], [<ore:plateBlueSteel>, null, <ore:plateBlueSteel>]]);
+recipes.addShaped(<advancedrocketry:rocketmotor>, [[<embers:blasting_core>, <embers:blasting_core>, <embers:blasting_core>], [null, <ore:plateTitanium>, null], [<ore:plateTitanium>, null, <ore:plateTitanium>]]);
+recipes.addShaped(<mekanismgenerators:generator:6>, [[null, <railcraft:charge:5>, null], [<ore:sheetPlastic>, <ore:plateBlueSteel>, <ore:sheetPlastic>], [<ore:sheetPlastic>, <ore:plateBlueSteel>, <ore:sheetPlastic>]]);
+recipes.addShaped(<buildinggadgets:buildingtool>, [[<thaumcraft:focus_1>, <tfc:brass_mechanisms>], [<thaumcraft:mechanism_simple>, <tfc:brass_mechanisms>], [<thaumcraft:mechanism_simple>, <tfc:brass_mechanisms>]]);
+recipes.addShaped(<witchery:poppet_shelf>, [[<witchery:spanish_moss>, <witchery:spanish_moss>, <witchery:spanish_moss>], [<minecraft:nether_brick>, <witchery:attuned_stone>, <minecraft:nether_brick>]]);
+recipes.addShaped(<immersiveengineering:conveyor>.withTag({conveyorType: "immersiveengineering:conveyor"}) * 6, [[null, <botania:dye:12>, null], [<ore:straw>, <ore:straw>, <ore:straw>]]);
 recipes.addShaped(<pneumaticcraft:kerosene_lamp>, [[<ore:plateIron>], [<thaumcraft:focus_1>], [<ore:plateIron>]]);
 recipes.addShaped(<deeperdepths:chiseled_copper>, [[null, <immersiveengineering:metal_decoration0:4>, null], [<immersiveengineering:metal_decoration0:4>, <immersiveengineering:metal_decoration0:7>, <immersiveengineering:metal_decoration0:4>], [null, <immersiveengineering:metal_decoration0:4>, null]]);
 recipes.addShaped(<immersiveengineering:metal_decoration0:7>, [[<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:blockSteel>, <thermaldynamics:duct_16:6>], [<thermaldynamics:duct_16:6>, <ore:plateBlackSteel>, <thermaldynamics:duct_16:6>]]);
@@ -163,12 +171,6 @@ recipes.addShaped(<ic2:crafting:7>, [[<ore:concrete>, <ore:sheetDoubleCopper>, <
 recipes.addShaped(<ic2:neutron_reflector>, [[<ore:nuggetBeryllium>, <ore:nuggetBeryllium>, <ore:nuggetBeryllium>], [<ore:nuggetBeryllium>, <ore:plateSteel>, <ore:nuggetBeryllium>], [<ore:nuggetBeryllium>, <ore:nuggetBeryllium>, <ore:nuggetBeryllium>]]);
 recipes.addShaped(<chisel:factory> * 64, [[<ore:concrete>, <ore:concrete>, <ore:concrete>], [null, <ore:ingotSteel>, null], [<ore:concrete>, <ore:concrete>, <ore:concrete>]]);
 recipes.addShaped(<minecraft:piston> * 4, [[<ore:plateIron>, <ore:plateIron>, <ore:plateIron>], [<ore:concrete>, <ore:stickIron>, <ore:concrete>], [<ore:concrete>, <tfc:brass_mechanisms>, <ore:concrete>]]);
-recipes.addShaped(<buildinggadgets:templatemanager>, [[<ore:plateIron>, <ore:plateIron>, <ore:plateIron>], [<thaumcraft:mind:1>, null, <thaumcraft:mind:1>], [<ore:plateIron>, <ore:plateIron>, <ore:plateIron>]]);
-recipes.addShaped(<buildinggadgets:destructiontool>, [[<ore:plateIron>, <embers:blasting_core>], [<ore:plateIron>, <embers:blasting_core>], [<ore:plateIron>, <thaumcraft:mind>]]);
-recipes.addShaped(<buildinggadgets:exchangertool>, [[<ore:quicksilver>, <ore:quicksilver>, <ore:quicksilver>], [<embers:blasting_core>, <thaumcraft:mind>, <embers:blasting_core>], [<ore:plateIron>, <thaumcraft:mind>, <ore:plateIron>]]);
-recipes.addShaped(<buildinggadgets:copypastetool>, [[<ore:plateIron>, <ore:quicksilver>], [<ore:plateIron>, <thaumcraft:mind>], [<ore:plateIron>, <ore:plateIron>]]);
-recipes.addShaped(<buildinggadgets:buildingtool>, [[<ore:plateIron>, <tfc:brass_mechanisms>], [<ore:plateIron>, <tfc:brass_mechanisms>], [<ore:plateIron>, <ore:plateIron>]]);
-recipes.addShaped(<buildinggadgets:buildingtool>, [[<ore:livingrock>, <ore:powderMana>, <ore:livingrock>], [<ore:livingrock>, <botania:sextant>, <ore:livingrock>], [<ore:livingrock>, <ore:powderMana>, <ore:livingrock>]]);
 recipes.addShaped(<embers:auto_hammer>, [[<ore:concrete>, null, <ore:blockSteel>], [<embers:blasting_core>, <ore:ingotSteel>, null], [<ore:concrete>, null, null]]);
 recipes.addShaped(<embers:auto_hammer>, [[<ore:concrete>, <ore:ingotCopper>, <tetra:hammer_head>], [<tetra:hammer_base>, <tetra:forged_beam>, null], [<ore:concrete>, <ore:ingotCopper>, null]]);
 recipes.addShaped(<embers:dawnstone_anvil>, [[null, <tfc:metal/anvil/black_steel>, null], [<ore:concrete>, <ore:concrete>, <ore:concrete>]]);

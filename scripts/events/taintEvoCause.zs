@@ -35,7 +35,7 @@ function difficulty(world as IWorld) as int
 	}
 	if diff has "HARD"
 	{
-		return 3;
+		return 4;
 	}
 	return 0;
 	

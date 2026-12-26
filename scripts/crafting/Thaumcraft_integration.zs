@@ -121,7 +121,6 @@ mods.thaumcraft.Infusion.registerRecipe("MOXROD", "NUCLEAR", <ic2:mox_fuel_rod>,
 
 
 <thaumcraft:amber>.addTooltip(format.gold("Obtained by mining petrified wood ore"));
-<thaumcraft:nugget:10>.addTooltip(format.gold("Obtained from gem and magnetite deposits"));
 <minecraft:quartz>.addTooltip(format.gold("Found in Quartz-rich Stone"));
 
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("minds 2.0", "MINDCLOCKWORK", 50, [<aspect:ordo>,<aspect:aer>], <thaumcraft:mind>, [[null,<thaumcraft:focus_1>,null],[<thaumcraft:mechanism_simple>,<thaumcraft:focus_1>,<thaumcraft:mechanism_simple> ],[<tfc:brass_mechanisms>, <tfc:brass_mechanisms>, <tfc:brass_mechanisms>]]);
@@ -130,10 +129,10 @@ mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("auracrafter 2.0", "ARCANEP
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("mechcrafter 2.0", "ARCANEPATTERNCRAFTER", 50, [<aspect:ordo>,<aspect:terra>], <mystgears:crafter_mechanical>, [[<thaumcraft:mechanism_simple>,<thaumcraft:plank_greatwood>,<thaumcraft:mechanism_simple>],[<thaumcraft:mechanism_simple>,<thaumcraft:plank_greatwood>,<thaumcraft:mechanism_simple>]]);
 
 
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("motors 2.0", "MOTOR", 100, [<aspect:ordo>,<aspect:aer>], <mystgears:essentia_motor>*2, [[<thaumcraft:plank_greatwood>,<thaumcraft:nugget:10>,<thaumcraft:plank_greatwood>],[<thaumcraft:plank_greatwood>,<thaumcraft:mechanism_simple>,<thaumcraft:plank_greatwood> ]]);
+mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("motors 2.0", "MOTOR", 100, [<aspect:ordo>,<aspect:aer>], <mystgears:essentia_motor>*2, [[<thaumcraft:plank_greatwood>,<thaumcraft:salis_mundus>,<thaumcraft:plank_greatwood>],[<thaumcraft:plank_greatwood>,<thaumcraft:mechanism_simple>,<thaumcraft:plank_greatwood> ]]);
 
 
-mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("centrifuge 2.0", "CENTRIFUGE", 100, [<aspect:ordo>,<aspect:perditio>], <thaumcraft:centrifuge>, [[null,<thaumcraft:tube>, null],[<thaumcraft:mechanism_simple>,<thaumcraft:nugget:10>,<thaumcraft:mechanism_simple>],[null, <thaumcraft:tube>, null] ]);
+mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("centrifuge 2.0", "CENTRIFUGE", 100, [<aspect:ordo>,<aspect:perditio>], <thaumcraft:centrifuge>, [[null,<thaumcraft:tube>, null],[<thaumcraft:mechanism_simple>,<thaumcraft:salis_mundus>,<thaumcraft:mechanism_simple>],[null, <thaumcraft:tube>, null] ]);
 
 mods.thaumcraft.ArcaneWorkbench.registerShapedRecipe("slurrypump 2.0", "IMPROVEDSMELTING", 75, [<aspect:ordo>,<aspect:aer>], <thaumcraft:smelter_aux>, [[<thaumcraft:plank_greatwood>,<thaumcraft:plank_greatwood>,<thaumcraft:plank_greatwood>],[<thaumcraft:mechanism_simple>,<ore:leather>,<thaumcraft:mechanism_simple>],[null, <ore:leather>, null] ]);
 

@@ -21,7 +21,7 @@ mods.mekanism.chemical.infuser.addRecipe(<gas:fluorine>,<gas:sulfuric_acid>, <ga
 
 reaction.addRecipe(<ore:dustSulfur>, <liquid:water>*100, <gas:oxygen>*150, null, <gas:sulfuric_acid>*100, 10000, 200);
 
-reaction.addRecipe(<ore:plateBlackSteel>*8, <liquid:hydrogen>*100, <gas:fluorine>*100, <tfc:metal/sheet/black_steel>*8, <gas:hydrofluoricacid>*200, 5000, 50);
+reaction.addRecipe(<ore:plateBlackSteel>*3, <liquid:hydrogen>*1000, <gas:fluorine>*1000, <tfc:metal/sheet/black_steel>*3, <gas:hydrofluoricacid>*1000, 5000, 50);
 reaction.addRecipe(<ore:oreDilithium>, <liquid:hydrofluoric_acid>*1000, <gas:sodium>*75, <tfc:powder/salt>*50, <gas:lithium>*400, 50000, 200);
 
 

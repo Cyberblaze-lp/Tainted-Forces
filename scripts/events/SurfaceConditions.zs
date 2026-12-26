@@ -192,6 +192,16 @@ import native.net.minecraftforge.common.DimensionManager;
 	{
 		addRestriction(true, false, [3], item);
 	}
+
+	for item in [
+		<minecraft:piston>,
+		<minecraft:sticky_piston>
+
+
+	] as IItemStack[]
+	{
+		addRestriction(false, false, [3], item);
+	}
 //End
 
 
