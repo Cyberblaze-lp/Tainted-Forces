@@ -19,7 +19,7 @@
     replaceableBlocks: $ROCKSTFCWATER
     checkWater: true
     chance: 0.001
-    height: [ 134, 170 ]
+    height: [ 124, 170 ]
     resolution: 2
     distance: 360
     dYaw: {
@@ -50,5 +50,13 @@
       startValRandFactor: 0.25
     }
     noiseYFactor: 0.6
+    wallDecorators: [ {
+        states: deeperdepths:deepslate
+        height: [ 100, 255 ]
+        integrity: 1
+        directions: up
+        placement: overlay
+        matchers: $ROCKSTFCWATER
+      } ]
   }
 }
