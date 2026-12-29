@@ -26,7 +26,8 @@
 		"rustichromia",
 		"sync",
 		"weather2",
-		"witchery"
+		"witchery",
+		"camping"
 	]{
 		recipes.removeByMod(mod);
 	}
@@ -71,8 +72,7 @@
 		<botania:spreader>,
 		<botania:tinyplanetblock>,
 		<botania:twigwand>,
-		<camping:campfire_cook>,
-		<camping:campfire_wood_off>,
+		
 		<chisel:factory>,
 		<clothesline:clothesline_anchor>,
 		<clothesline:clothesline>,
@@ -431,7 +431,6 @@
 	]{
 		recipes.removeByRecipeName(name);
 	}
-	recipes.removeShaped(<camping:knife>, [[<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>], [<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>], [<minecraft:dye:1>, <minecraft:iron_ingot>, <minecraft:dye:1>]]);
 	recipes.removeShaped(<ic2:neutron_reflector>, [[<ore:dustTin>, <ore:dustCoal>, <ore:dustTin>],[<ore:dustCoal>, <ore:plateCopper>, <ore:dustCoal>], [<ore:dustTin>, <ore:dustCoal>, <ore:dustTin>]]);
 	recipes.removeShaped(<ic2:thick_neutron_reflector>, [[<ore:plateCopper>, <ic2:neutron_reflector>, <ore:plateCopper>],[<ic2:neutron_reflector>, <ore:plateCopper>, <ic2:neutron_reflector>], [<ore:plateCopper>, <ic2:neutron_reflector>, <ore:plateCopper>]]);
 	recipes.removeShaped(<ic2:wrench_new>, [[null, <ore:ingotBronze>, null], [<ore:ingotBronze>, <ore:ingotBronze>, <ore:ingotBronze>], [<ore:ingotBronze>, null, <ore:ingotBronze>]]);
@@ -641,8 +640,6 @@
 //JEI
 	for item in [
 		<advancedrocketry:concrete>,
-		<camping:campfire_cook>,
-		<camping:campfire_wood_off>,
 		<extrautils2:angelring:*>,
 		<ic2:crafting:2>,
 		<ic2:cutter>,

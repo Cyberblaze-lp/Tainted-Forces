@@ -1,5 +1,5 @@
 #priority 253
-
+#reloadable
 //Removal
     <ore:gemCoal>.remove(<minecraft:coal:1>);
     <ore:blockFuelCoke>.remove(<railcraft:generic:6>);
@@ -9,11 +9,14 @@
     <ore:ingotSilicon>.remove(<libvulpes:productingot:3>);
     <ore:nuggetSilicon>.remove(<libvulpes:productnugget:3>);
     <ore:bouleSilicon>.remove(<libvulpes:productboule:3>);
+
+    /* 
     <ore:gearCopper>.remove(<immersiveintelligence:motor_gear>);
     <ore:gearBrass>.remove(<immersiveintelligence:motor_gear:1>);
     <ore:gearIron>.remove(<immersiveintelligence:motor_gear:2>);
     <ore:gearSteel>.remove(<immersiveintelligence:motor_gear:3>);
     <ore:gearTungsten>.remove(<immersiveintelligence:motor_gear:4>);
+    */
     <ore:ingotAdvancedElectronicAlloy>.remove(<immersiveintelligence:material_ingot>);
     <ore:plateAdvancedElectronicAlloy>.remove(<immersiveintelligence:material_plate>);
     <ore:dustAdvancedElectronicAlloy>.remove(<immersiveintelligence:material_dust>);

@@ -1,3 +1,4 @@
+
 import crafttweaker.item.IItemStack;
 import crafttweaker.item.IIngredient;
 import mods.terrafirmacraft.ItemRegistry;
@@ -39,6 +40,8 @@ for item in <ore:hammer>.items
 
 <immersiveengineering:drill>.definition.setHarvestLevel("pickaxe", 3); 
 <immersiveengineering:drill>.definition.setHarvestLevel("shovel", 3); 
+
+
 
 
 ItemRegistry.registerItemMetal(<thaumcraft:mind>,"brass",288,true);

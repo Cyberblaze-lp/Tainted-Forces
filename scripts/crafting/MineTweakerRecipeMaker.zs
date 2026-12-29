@@ -59,7 +59,7 @@ recipes.addShapeless(<tfc:metal/dust/pig_iron> * 2, [<ore:dustWroughtIron>, <ore
 recipes.addShapeless(<tfc:metal/dust/pig_iron> * 2, [<ore:dustWroughtIron>, <ore:dustWroughtIron>, <ore:dustManganese>, <ore:dustManganese>, <ore:dustManganese>, <ore:dustFlux>, <ore:dustFlux>, <ore:dustFlux>, <ore:dustCoal>]);
 recipes.addShapeless(<minecraft:crafting_table>, [<ore:workbench>]);
 
-recipes.addShapeless(<camping:logseat>, [<ore:logWood>, <camping:knife>]);
+
 
 
 recipes.addShapeless(<minecraft:cobblestone> * 3, [<ore:cobblestone>, <ore:mortar>, <ore:cobblestone>, <ore:cobblestone>]);
@@ -87,7 +87,6 @@ recipes.addShapeless(<minecraft:iron_nugget>, [<ore:nuggetWroughtIron>]);
 
 recipes.addShapeless(<minecraft:ender_eye>, [<ore:enderpearl>, <thaumcraft:void_seed>, <ore:powderBlaze>]);
 recipes.addShapeless(<advancedrocketry:thermite> * 8, [<ore:dustAluminium>, <ore:dustPigIron>, <thaumcraft:alumentum>]);
-recipes.addShapeless(<camping:parts> * 2, [<ore:leatherArtificial>, <minecraft:rabbit_hide>, <camping:knife>.reuse()]);
 
 
 // ================================================================================

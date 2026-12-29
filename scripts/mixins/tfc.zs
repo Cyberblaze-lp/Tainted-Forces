@@ -20,6 +20,7 @@ import native.net.dries007.tfc.api.util.IBellowsConsumerBlock;
 import native.net.minecraft.util.EnumFacing;
 import native.net.minecraft.util.math.Vec3i;
 import native.vazkii.botania.api.state.BotaniaStateProps;
+import native.net.minecraft.init.Blocks;
 
 
 
@@ -41,29 +42,7 @@ zenClass MixinWeightsMetal {
 }
 
 
-#mixin {targets: "blusunrize.immersiveengineering.common.blocks.multiblocks.MultiblockCokeOven" }
-zenClass MixinFirebrick {
 
-    #mixin Overwrite 
-    function isBlockTrigger(state as IBlockState) as bool
-    {
-        return state.getBlock()==BlocksTFC.FIRE_BRICKS;
-    }
-    #mixin Redirect {method: "createStructure", at:{value:"INVOKE", target:"Lblusunrize/immersiveengineering/common/util/Utils;isBlockAt(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/Block;I)Z"}} 
-    function modifyBlockCheck(world as World, pos as BlockPos, b as Block , meta as int) as bool 
-    {
-        return Utils.isBlockAt(world, pos, BlocksTFC.FIRE_BRICKS , 0);
-    }
-}
-
-#mixin {targets: "blusunrize.immersiveengineering.common.blocks.stone.TileEntityCokeOven"}
-zenClass MixinFirebrickBack {
-    #mixin Overwrite 
-    function getOriginalBlock() as ItemStack
-    {
-        return ItemStack(BlocksTFC.FIRE_BRICKS);
-    }
-}
 
 #mixin {targets: "net.dries007.tfc.types.DefaultRecipes" }
 zenClass MixinNukeQuern {
@@ -84,7 +63,7 @@ zenClass MixinWaterCheck
     #mixin Static
     function isFreshWater(current as IBlockState) as bool
     {
-        return current == FluidRegistry.WATER.getBlock().getDefaultState();
+        return current == Blocks.FLOWING_WATER;
     }
 
 }

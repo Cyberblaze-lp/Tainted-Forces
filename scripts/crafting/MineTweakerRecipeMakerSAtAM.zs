@@ -39,8 +39,7 @@ recipes.addShapeless(<minecraft:stone:3>, [<ore:stoneDiorite>]);
 recipes.addShapeless(<minecraft:stone:1>, [<ore:stoneGranite>]);
 
 recipes.addShapeless(<immersiveengineering:material:1>, [<ore:rodIron>]);
-recipes.addShapeless(<camping:sleeping_bag>, [<ore:clothHighQuality>, <ore:dyeRed>, <camping:knife>.reuse()]);
-recipes.addShapeless(<camping:parts:2>, [<ore:pickHead>, <ore:hammer>.transformDamage(1)]);
+
 recipes.addShapeless(<minecraft:pumpkin>, [<firmalife:lit_pumpkin_face>]);
 recipes.addShapeless(<tfc:metal/sheet/brass>, [<ore:sheetmetalBrass>]);
 recipes.addShapeless(<minecraft:slime_ball>, [<ore:glue>, <ore:dyeLime>]);
@@ -87,9 +86,6 @@ recipes.addShaped(<immersiveengineering:metal_device0:6> * 4, [[<ore:plateIron>,
 recipes.addShaped(<chisel:chisel_iron>, [[<ore:chiselHead>, null], [null, <ore:nuggetCopper>]]);
 recipes.addShaped(<tfc:peat>, [[<ore:dustAsh>, <ore:dustAsh>, <ore:dustAsh>], [<ore:dustAsh>, <ore:dustAsh>, <ore:dustAsh>], [<ore:dustAsh>, <ore:dustAsh>, <ore:dustAsh>]]);
 recipes.addShaped(<embers:heat_coil>, [[<ore:wireCopper>, <ore:wireCopper>, <ore:wireCopper>], [<minecraft:nether_brick>, <embers:mech_core>, <minecraft:nether_brick>]]);
-recipes.addShaped(<camping:tent:3>, [[null, <tfc:crop/product/burlap_cloth>, null], [<camping:parts:2>, null, <camping:parts:2>]]);
-recipes.addShaped(<camping:tent:15>, [[null, <ore:clothHighQuality>, null], [<camping:parts:2>, null, <camping:parts:2>]]);
-recipes.addShaped(<camping:knife>, [[<ore:knife>, <ore:dyeRed>], [<ore:saw>, <ore:dyeRed>], [<ore:chisel>, <ore:dyeRed>]]);
 recipes.addShaped(<minecraft:beacon>, [[<ore:blockGlassColorless>, <ore:blockGlassColorless>, <ore:blockGlassColorless>], [<ore:blockGlassColorless>, <ore:gemExquisiteDiamond>, <ore:blockGlassColorless>], [<ore:obsidian>, <thaumcraft:alumentum>, <ore:obsidian>]]);
 recipes.addShaped(<immersiveengineering:jerrycan>, [[<ore:tuyere>, <ore:dyeGreen>], [<ore:plateWroughtIron>, <minecraft:bucket>], [<ore:plateWroughtIron>, <ore:plateWroughtIron>]]);
 recipes.addShaped(<thaumcraft:baubles:6>, [[null, <ore:leather>, null], [<ore:leather>, null, <ore:leather>], [<ore:sheetRoseGold>, <ore:gemExquisite>, <ore:sheetRoseGold>]]);
